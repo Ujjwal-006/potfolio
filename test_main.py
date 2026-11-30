@@ -199,8 +199,8 @@ def test_api_attributes_endpoint():
 def test_api_download_cv_endpoint():
     response = client.get("/api/download-cv")
     assert response.status_code == 200
-    data = response.json()
-    assert data["dossier"] == "ANF-2025-CV"
+    assert response.headers.get("content-type") == "application/pdf"
+    assert response.content.startswith(b"%PDF")
 
 
 def test_health_check():

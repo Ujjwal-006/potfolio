@@ -2,10 +2,17 @@ import os
 from typing import Any, Dict, List, Optional
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+from sqlalchemy.orm import Session
 
+from database import Base, engine, get_db
+from models import TransferInquiry, TransferInquiryCreate, TransferInquiryResponse
+
+
+Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="Ujjwal Official Digital Portfolio API",
@@ -27,23 +34,39 @@ app.add_middleware(
 # Dynamic Data & Utility Endpoints
 
 PUBLIC_DIR = Path(__file__).parent / "public"
+STATIC_DIR = PUBLIC_DIR / "static"
 
-HTML_MAP = {
-    "index.html": "/",
-    "about.html": "/about",
-    "projects.html": "/projects",
-    "experience.html": "/experience",
-    "contact.html": "/contact",
-    "attributes.html": "/attributes",
-    "career-stats.html": "/career-stats",
+if STATIC_DIR.is_dir():
+    app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
+
+ROUTE_TO_FILE = {
+    "": "index.html",
+    "home": "index.html",
+    "index.html": "index.html",
+    "about": "about.html",
+    "about.html": "about.html",
+    "projects": "projects.html",
+    "projects.html": "projects.html",
+    "experience": "experience.html",
+    "experience.html": "experience.html",
+    "contact": "contact.html",
+    "contact.html": "contact.html",
+    "attributes": "attributes.html",
+    "attributes.html": "attributes.html",
+    "career-stats": "career-stats.html",
+    "career-stats.html": "career-stats.html",
 }
 
 LEGACY_MAP = {
     "hero_page.html": "index.html",
+    "hero page.html": "index.html",
     "about_me.html": "about.html",
+    "about me.html": "about.html",
     "project.html": "projects.html",
-    "contect_and_match_record.html": "contact.html",
+    "contect_and_match_record.html": "experience.html",
+    "contect and match record.html": "experience.html",
     "transfer_desk.html": "contact.html",
+    "transfer desk.html": "contact.html",
     "atribute.html": "attributes.html",
 }
 # ==========================================
@@ -329,24 +352,10 @@ async def get_attributes():
 @app.get("/api/download-cv", summary="Download Dossier / CV")
 @app.get("/download-cv", summary="Download Dossier / CV Direct Route")
 async def download_cv():
-    cv_content = {
-        "dossier": "ANF-2025-CV",
-        "candidate": "Ujjwal",
-        "title": "Principal Creative Technologist & Full-Stack Architect",
-        "experience_years": 8,
-        "key_skills": [
-            "FastAPI / Python",
-            "Three.js / WebGL / GLSL",
-            "Go / WebRTC / WebSockets",
-            "Distributed Systems Architecture",
-            "Kubernetes / Docker / Cloud Infrastructure",
-        ],
-        "contact": "director@anfield-tech.dev",
-        "status": "Ready for Squad Registration",
-    }
-    return JSONResponse(
-        content=cv_content,
-        headers={"Content-Disposition": "attachment; filename=Ujjwal_Tactical_Dossier_CV.json"},
+    return FileResponse(
+        PUBLIC_DIR / "static" / "Ujjwal_Turkar_Resume.pdf",
+        media_type="application/pdf",
+        filename="Ujjwal_Turkar_Resume.pdf",
     )
 
 
@@ -355,37 +364,30 @@ async def health_check():
     return {"status": "ok", "service": "portfolio-backend"}
 
 
+@app.post(
+    "/api/transfer-inquiries",
+    response_model=TransferInquiryResponse,
+    summary="Transfer Inquiry",
+)
+async def create_transfer_inquiry(
+    payload: TransferInquiryCreate,
+    db: Session = Depends(get_db),
+):
+    """Validate and persist a transfer inquiry submission."""
+    inquiry = TransferInquiry(**payload.model_dump())
+    db.add(inquiry)
+    db.commit()
+    db.refresh(inquiry)
+    return inquiry
+
+
 @app.get("/{path:path}")
 async def serve_html(path: str):
     """Serve static HTML pages from the public directory."""
-    if path.startswith("/"):
-        path = path[1:]
-    # Check legacy .html aliases first
-    if path in LEGACY_MAP:
-        template_name = LEGACY_MAP[path]
-        return FileResponse(PUBLIC_DIR / HTML_MAP[template_name])
-    # Then check direct HTML pages
-    if path in HTML_MAP:
-        return FileResponse(PUBLIC_DIR / HTML_MAP[path])
-    # Otherwise 404
+    clean_path = path.strip("/")
+    filename = LEGACY_MAP.get(clean_path) or ROUTE_TO_FILE.get(clean_path)
+    if filename:
+        target = PUBLIC_DIR / filename
+        if target.is_file():
+            return FileResponse(target)
     return JSONResponse({"detail": "Not found"}, status_code=404)
-
-
-@app.post("/api/transfer-inquiries", summary="Transfer Inquiry")
-async def create_transfer_inquiry(
-    *,
-    caller_name: str = Form(...),
-    caller_org: Optional[str] = Form(None),
-    caller_email: str = Form(...),
-    engagement_type: str = Form(...),
-    contract_terms: str = Form(...),
-):
-    """Accept transfer inquiry submission."""
-    return {
-        "id": 1,
-        "caller_name": caller_name,
-        "caller_org": caller_org,
-        "caller_email": caller_email,
-        "engagement_type": engagement_type,
-        "contract_terms": contract_terms,
-    }

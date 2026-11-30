@@ -1,0 +1,761 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#e5e2de","surface-bright":"#fcf9f2","primary":"#040404","tertiary":"#0c0300","on-surface-variant":"#464741","surface-container":"#f1eee7","on-secondary-fixed":"#01210f","surface-container-high":"#ebe8e1","surface-container-highest":"#e5e2db","on-error-container":"#93000a","on-secondary-container":"#496a52","on-secondary-fixed-variant":"#2e4e37","secondary-fixed":"#c7ecce","error-container":"#ffdad6","surface":"#fcf9f2","on-secondary":"#ffffff","surface-dim":"#dcdad3","outline":"#777771","inverse-primary":"#c8c6c3","on-primary-fixed-variant":"#474744","on-primary-fixed":"#1c1c1a","background":"#fcf9f2","surface-container-low":"#f6f3ec","surface-tint":"#5f5e5c","on-background":"#1c1c18","on-tertiary-fixed-variant":"#713700","tertiary-fixed-dim":"#ffb785","surface-container-lowest":"#ffffff","secondary-container":"#c4e9cb","secondary-fixed-dim":"#abcfb2","secondary":"#45664e","surface-variant":"#e5e2db","tertiary-container":"#341600","primary-container":"#1e1e1c","on-tertiary-fixed":"#301400","on-surface":"#1c1c18","error":"#ba1a1a","inverse-surface":"#31312c","on-error":"#ffffff","on-tertiary":"#ffffff","tertiary-fixed":"#ffdcc6","inverse-on-surface":"#f3f0e9","on-primary":"#ffffff","outline-variant":"#c7c7bf","on-tertiary-container":"#cc6d19","on-primary-container":"#878683","primary-fixed-dim":"#c8c6c3"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","space-xl":"2.5rem","gutter":"1rem","margin":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","space-lg":"1.5rem","margin-desktop":"2rem","gutter-desktop":"1.5rem"},fontFamily:{"telemetry-dense":["Space Mono"],"label-sm":["Space Mono"],"headline-lg":["Space Grotesk"],"headline-xl":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"telemetry-readout":["Space Mono"],"label-md":["Space Mono"],"body-lg":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-sm":["Space Grotesk"],"body-md":["Space Grotesk"],"label-lg":["Space Mono"],"headline-md":["Space Grotesk"]},fontSize:{"telemetry-dense":["11px",{"lineHeight":"14px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-xl":["36px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"telemetry-readout":["14px",{"lineHeight":"20px","letterSpacing":"-0.02em","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.08em","fontWeight":"700"}],"headline-md":["18px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface select-none"><header class="fixed top-0 left-0 right-0 z-50 bg-surface flex flex-col"><div class="h-7 w-full bg-surface-container-high border-b border-primary px-margin flex items-center justify-between font-label-sm text-label-sm"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><div class="w-2 h-2 bg-secondary border border-primary animate-pulse"></div><span class="font-label-sm text-label-sm text-on-surface uppercase">SYS_RELAY: ONLINE</span></div><span class="text-outline">|</span><span class="text-outline hidden md:inline">|</span></div><div class="flex items-center gap-space-md"><span class="text-outline hidden lg:inline">|</span><div class="flex items-center gap-space-xs"><div class="w-2 h-2 bg-tertiary-fixed-dim border border-primary"></div><span class="font-label-sm text-label-sm text-on-surface uppercase">MONITORING ACTIVE</span></div><button class="bg-surface-container border border-primary px-space-xs py-0 text-label-sm font-label-sm text-on-surface shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" type="button">PAUSE/RESUME</button></div></div><div class="h-15 w-full bg-surface-container-lowest border-b border-primary px-margin flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="w-8 h-8 bg-primary text-on-primary flex items-center justify-center font-label-lg text-label-lg font-bold shadow-[1px_1px_0px_#1e1e1c]">VX</div><div class="flex flex-col"><div class="font-headline-md text-headline-md font-bold tracking-tight text-primary leading-none">VOXRELAY MODEL 770-LAB</div><div class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase mt-space-xs">DUAL-ACOUSTIC TELEMETRY CONSOLE</div></div></div><div class="hidden xl:flex items-center gap-space-lg font-label-sm text-label-sm border-l border-r border-primary px-space-md"><div class="flex flex-col"><span class="text-outline uppercase text-[9px]">CALL DURATION</span><span class="font-telemetry-readout text-telemetry-readout font-bold text-error leading-none">00:14:38.2</span></div><div class="flex flex-col"><span class="text-outline uppercase text-[9px]">CALLER ID / CRM REF</span><span class="font-telemetry-readout text-telemetry-readout text-on-surface leading-none">+1-800-555-0199 [REC-8820]</span></div><div class="flex flex-col"><span class="text-outline uppercase text-[9px]">INFERRED INTENT</span><span class="font-label-sm text-label-sm bg-surface-container-high border border-primary px-space-xs text-on-surface">FAULT_ISOLATION_STAGE_3</span></div></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex flex-col text-right font-label-sm text-label-sm"><span class="text-outline uppercase text-[9px]">OPERATOR</span><span class="text-on-surface font-bold">TECH-704 / LAB-UNIT-D</span></div><div class="w-8 h-8 bg-primary flex items-center justify-center border border-primary shadow-[1px_1px_0px_#1e1e1c]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-22 bottom-0 w-64 bg-surface-container border-r border-primary z-40 flex flex-col justify-between"><div class="flex flex-col"><div class="bg-primary text-on-primary px-space-md py-space-xs font-label-sm text-label-sm tracking-widest uppercase flex items-center justify-between"><span class="">PROGRAM SELECT</span><span class="font-telemetry-dense text-telemetry-dense text-outline-variant">9600 BAUD</span></div><nav class="flex flex-col p-space-sm gap-space-xs" data-active-classes="bg-primary text-on-primary font-bold shadow-[1px_1px_0px_#1e1e1c]"><a aria-current="page" class="flex items-center px-space-md py-space-sm border border-primary active:translate-x-[1px] active:translate-y-[1px] uppercase transition-none bg-primary text-on-primary font-bold shadow-[1px_1px_0px_#1e1e1c]" data-path="cockpit" href="#"><span class="text-outline mr-space-sm">[01]</span>COCKPIT</a><a class="flex items-center px-space-md py-space-sm border border-primary bg-surface font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase transition-none" data-path="supervisor-dashboard" href="#"><span class="text-outline mr-space-sm">[02]</span>SUPERVISOR DASHBOARD</a><a class="flex items-center px-space-md py-space-sm border border-primary bg-surface font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase transition-none" data-path="telemetry-recorder" href="#"><span class="text-outline mr-space-sm">[03]</span>TELEMETRY RECORDER</a><a class="flex items-center px-space-md py-space-sm border border-primary bg-surface font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase transition-none" data-path="relay-configuration" href="#"><span class="text-outline mr-space-sm">[04]</span>RELAY CONFIGURATION</a></nav></div><div class="p-space-sm border-t border-primary bg-surface-container-low flex flex-col gap-space-xs font-label-sm text-label-sm"><div class="flex justify-between items-center text-outline text-[10px]"><span class="">HARDWARE CHASSIS</span><span class="">SER. 770-984-L</span></div><div class="bg-surface-container-highest border border-primary p-space-xs font-telemetry-dense text-telemetry-dense text-on-surface flex justify-between"><span class="">RELAY CARRIER:</span><span class="font-bold text-secondary">LOCKED (60Hz)</span></div><a class="block text-center border border-primary bg-primary text-on-primary py-space-xs font-label-sm text-label-sm hover:bg-surface-container-highest hover:text-on-surface shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase transition-none" data-path="auth-terminal" href="#">[00] AUTH / TERMINAL</a></div></aside><div class="pl-64"><main class="relative pt-22 min-h-screen bg-surface w-full p-margin-desktop"><div class="flex flex-col w-full">
+<!-- LABORATORY TICK TAPE & SUBSTRATE MATRIX CONTAINER -->
+<div class="flex flex-col w-full bg-surface text-on-surface select-none pb-12 font-body-md">
+<!-- SUB-BANNER / RUNTIME CHASSIS CALIBRATION (TOP STATUS DUAL ROW) -->
+<div class="w-full bg-surface-container border-b border-primary flex flex-col mb-4">
+<!-- ROW 1: REALTIME RUNTIME METRICS & CARRIER FREQUENCY -->
+<div class="bg-surface-container-high px-4 py-1.5 border-b border-primary flex flex-wrap items-center justify-between font-label-sm text-label-sm text-on-surface">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-secondary border border-primary inline-block animate-pulse"></span>
+<span class="tracking-widest font-bold">SYS_RELAY: ONLINE</span>
+</div>
+<span class="text-outline">/</span>
+<span class="font-telemetry-dense text-telemetry-dense" id="utc-clock">UTC 16:22:06.214</span>
+<span class="text-outline hidden md:inline">/</span>
+<span class="font-telemetry-dense text-telemetry-dense text-on-surface-variant hidden md:inline">CHANNEL: STEREO [48.0 kHz / 24-BIT LPCM]</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-telemetry-dense text-telemetry-dense hidden lg:inline">LATENCY: 84ms (JITTER: 1.2ms)</span>
+<span class="text-outline hidden lg:inline">/</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-on-tertiary-container border border-primary inline-block"></span>
+<span class="font-bold">MONITORING ACTIVE</span>
+</div>
+<button class="bg-surface-container-lowest border border-primary px-2 py-0.5 font-label-sm text-label-sm shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" id="stream-toggle-btn">
+            PAUSE STREAM
+          </button>
+</div>
+</div>
+<!-- ROW 2: ACTIVE SESSION TELEMETRY & CRM BINDING -->
+<div class="bg-surface-container-lowest px-4 py-2 flex flex-wrap items-center justify-between gap-y-2">
+<div class="flex items-center gap-3">
+<div class="w-7 h-7 bg-primary text-surface-bright flex items-center justify-center font-label-lg text-label-lg font-bold shadow-[1px_1px_0px_#1e1e1c]">
+            VX
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-primary">VOXRELAY</span>
+<span class="bg-surface-container border border-primary px-1.5 py-0.2 font-label-sm text-label-sm">MODEL 770-LAB</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-bold">
+<span class="w-1.5 h-1.5 bg-secondary"></span> STREAM READY
+              </span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">DUAL-ACOUSTIC TELEMETRY &amp; NEURAL AGENT ASSIST</span>
+</div>
+</div>
+<div class="flex items-center gap-6 font-label-sm text-label-sm border-l border-primary pl-4">
+<div class="flex flex-col">
+<span class="text-outline uppercase text-[9px]">CALL DURATION</span>
+<span class="font-telemetry-readout text-telemetry-readout font-bold text-error leading-tight" id="call-timer">00:07:39.7</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline uppercase text-[9px]">CALLER ID</span>
+<span class="font-telemetry-readout text-telemetry-readout font-bold text-primary leading-tight">#CUST-88392 (Rajesh Sharma)</span>
+</div>
+<div class="flex flex-col hidden sm:flex">
+<span class="text-outline uppercase text-[9px]">INFERRED INTENT</span>
+<span class="bg-surface-container-high border border-primary px-1.5 py-0.5 text-on-tertiary-container font-bold leading-tight">CARD UNBLOCK / FEE WAIVER</span>
+</div>
+<div class="flex flex-col hidden md:flex text-right">
+<span class="text-outline uppercase text-[9px]">OPERATOR ASSIGNMENT</span>
+<span class="font-label-sm text-label-sm font-bold text-primary leading-tight">AGT_01 // Priya Sharma</span>
+</div>
+</div>
+</div>
+</div>
+<!-- MAIN CONSOLE RACK (5/4/3 GRID SPLIT) -->
+<div class="grid grid-cols-12 gap-4 w-full">
+<!-- ======================================================== -->
+<!-- CONSOLE 01: ACOUSTIC TELEMETRY & REALTIME FEED (5 COLS) -->
+<!-- ======================================================== -->
+<section class="col-span-12 lg:col-span-5 flex flex-col gap-4">
+<!-- ACOUSTIC DUAL VU DECIBEL MONITOR -->
+<div class="bg-surface-container-lowest border border-primary p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col gap-2">
+<div class="bg-primary text-on-primary px-2 py-1 flex items-center justify-between font-label-sm text-label-sm tracking-wider">
+<span class="font-bold">CONSOLE 01 // DUAL-CH ACOUSTIC DECIBEL WELL</span>
+<span class="text-outline-variant font-telemetry-dense">REF: 0 dB = 0.775V RMS</span>
+</div>
+<!-- DARK INSET WELL -->
+<div class="bg-tertiary p-3 border border-primary flex flex-col gap-3 shadow-[inset_1px_1px_0px_#000000]">
+<!-- CHANNEL A: AGENT -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm text-surface-container-highest">
+<span class="font-bold tracking-wider">CH-A: AGENT 01 (PRIYA)</span>
+<span class="font-telemetry-dense text-secondary-fixed-dim" id="agent-db-val">-17.9 dB RMS</span>
+</div>
+<!-- 24-SEGMENT HARDWARE DECIBEL BAR -->
+<div class="grid grid-cols-24 gap-[2px] h-4 bg-primary-container p-[2px] border border-outline" id="meter-ch-a">
+<!-- 24 physical segments filled dynamically via JS loop/static markup -->
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+</div>
+<div class="flex justify-between text-[8px] font-label-sm text-outline-variant px-0.5">
+<span class="">-40</span><span class="">-20</span><span class="">-10</span><span class="">-5</span><span class="">0</span><span class="">+3</span><span class="">+6</span>
+</div>
+</div>
+<!-- CHANNEL B: CALLER -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm text-surface-container-highest">
+<span class="font-bold tracking-wider">CH-B: CALLER (R. SHARMA)</span>
+<span class="font-telemetry-dense text-tertiary-fixed-dim" id="caller-db-val">-15.3 dB RMS</span>
+</div>
+<!-- 24-SEGMENT HARDWARE DECIBEL BAR -->
+<div class="grid grid-cols-24 gap-[2px] h-4 bg-primary-container p-[2px] border border-outline" id="meter-ch-b">
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-secondary h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+<div class="bg-surface-dim opacity-20 h-full"></div>
+</div>
+<div class="flex justify-between text-[8px] font-label-sm text-outline-variant px-0.5">
+<span class="">-40</span><span class="">-20</span><span class="">-10</span><span class="">-5</span><span class="">0</span><span class="">+3</span><span class="">+6</span>
+</div>
+</div>
+</div>
+</div>
+<!-- LIVE DIARIZATION & RECOGNITION STREAM -->
+<div class="bg-surface-container-lowest border border-primary flex-1 p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col justify-between">
+<div>
+<div class="bg-surface-container-high border-b border-primary p-2 flex items-center justify-between font-label-sm text-label-sm mb-2">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-error animate-ping inline-block"></span>
+<span class="font-bold uppercase tracking-wider">LIVE DIARIZATION STREAM</span>
+</div>
+<div class="flex items-center gap-2 text-outline">
+<span class="">MODEL: CONFORMER-XL</span>
+<span class="">/</span>
+<span class="text-on-surface font-bold">AUTO-SCROLL ON</span>
+</div>
+</div>
+<!-- TRACTOR FEED TRANSCRIPT CONTAINER -->
+<div class="flex flex-col gap-3 max-h-[380px] overflow-y-auto pr-1" id="transcript-feed">
+<!-- TURN 01: AGENT -->
+<div class="bg-surface p-2 border-l-4 border-secondary border border-outline-variant">
+<div class="flex justify-between items-center font-label-sm text-label-sm mb-1 text-on-surface-variant">
+<span class="font-bold text-secondary">CH-A [00:00:12] // AGENT 01 (PRIYA)</span>
+<span class="font-telemetry-dense text-[10px]">CONF: 0.992</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                  "Good afternoon Mr. Sharma. Thank you for calling Priority Bank Line. My name is Priya. Before we review your platinum account balance, I am required to inform you that this acoustic telemetry session is monitored for regulatory archival."
+                </p>
+</div>
+<!-- TURN 02: CALLER -->
+<div class="bg-surface p-2 border-l-4 border-on-tertiary-container border border-outline-variant">
+<div class="flex justify-between items-center font-label-sm text-label-sm mb-1 text-on-surface-variant">
+<span class="font-bold text-on-tertiary-container">CH-B [00:00:46] // CALLER (RAJESH)</span>
+<span class="font-telemetry-dense text-[10px]">CONF: 0.984</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                  "Yes, fine. Look, my card ending in <span class="bg-surface-container border border-primary px-1 py-0.2 font-label-sm text-label-sm font-bold text-error">[REDACTED_PCI:•••• 4581]</span> was declined in Munich this morning. Also, I was hit with an annual maintenance charge of ₹3,500 that your branch executive promised would be completely waived."
+                </p>
+</div>
+<!-- TURN 03: AGENT -->
+<div class="bg-surface p-2 border-l-4 border-secondary border border-outline-variant">
+<div class="flex justify-between items-center font-label-sm text-label-sm mb-1 text-on-surface-variant">
+<span class="font-bold text-secondary">CH-A [00:01:14] // AGENT 01 (PRIYA)</span>
+<span class="font-telemetry-dense text-[10px]">CONF: 0.998</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                  "I apologize for the friction while abroad, Mr. Sharma. I have immediately isolated your account security profile. I see the temporary travel lock triggered on terminal ID TX-991."
+                </p>
+</div>
+<!-- TURN 04: CALLER -->
+<div class="bg-surface p-2 border-l-4 border-on-tertiary-container border border-outline-variant">
+<div class="flex justify-between items-center font-label-sm text-label-sm mb-1 text-on-surface-variant">
+<span class="font-bold text-on-tertiary-container">CH-B [00:02:08] // CALLER (RAJESH)</span>
+<span class="font-telemetry-dense text-[10px]">CONF: 0.976</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                  "Can you reverse the fee and issue an emergency contactless token to my international mobile roaming? I have my secondary verification ready on <span class="bg-surface-container border border-primary px-1 py-0.2 font-label-sm text-label-sm font-bold text-error">[REDACTED_PCI:•••• 8821]</span>."
+                </p>
+</div>
+</div>
+</div>
+<!-- CADENCE METRICS & AUDIO BUS STATUS -->
+<div class="mt-3 border-t border-primary pt-2 flex flex-col gap-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface">
+<span class="font-bold">TALK-TO-LISTEN RATIO</span>
+<span class="font-telemetry-dense">AGENT: 42% / CALLER: 58%</span>
+</div>
+<!-- CADENCE SPLIT BAR -->
+<div class="w-full h-3 bg-surface-container flex border border-primary">
+<div class="h-full bg-secondary" style="width: 42%;"></div>
+<div class="h-full bg-on-tertiary-container" style="width: 58%;"></div>
+</div>
+<div class="flex justify-between text-[9px] font-label-sm text-outline uppercase">
+<span class="">TARGET BALANCE: ~45/55 OPTIMAL PACING</span>
+<span class="">INTERRUPTIONS: 0 | CURRENT GAP: 0.4s</span>
+</div>
+<!-- AUDIO HARDWARE TOOLBAR -->
+<div class="flex items-center justify-between bg-surface-container-high p-1.5 border border-primary mt-1">
+<div class="flex items-center gap-2">
+<button class="bg-surface border border-primary px-2 py-0.5 font-label-sm text-label-sm shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none">
+                  TEST 1kHz TONE
+                </button>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="w-2 h-2 bg-secondary inline-block"></span>
+<span class="">DSP DE-NOISE: ON</span>
+</div>
+</div>
+<span class="font-telemetry-dense text-telemetry-dense text-outline">CODEC: OPUS 24kbps/VBR</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- CONSOLE 02: NEURAL COPILOT & KB REASONING SURFACE (4 COLS) -->
+<!-- ======================================================== -->
+<section class="col-span-12 lg:col-span-4 flex flex-col gap-4">
+<!-- REAL-TIME ACOUSTIC SENTIMENT GAUGE -->
+<div class="bg-surface-container-lowest border border-primary p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col gap-2">
+<div class="bg-primary text-on-primary px-2 py-1 flex items-center justify-between font-label-sm text-label-sm">
+<span class="font-bold">CONSOLE 02 // NEURAL COPILOT DISPATCH</span>
+<span class="text-outline-variant font-telemetry-dense">LATENT: T+140ms</span>
+</div>
+<!-- SENTIMENT METER DECK -->
+<div class="bg-surface-container p-2.5 border border-primary flex flex-col gap-2">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="font-bold">CALLER SENTIMENT TRAJECTORY</span>
+<span class="text-secondary font-bold font-telemetry-dense">CURRENT: RECEPTIVE / SATISFIED (+0.85)</span>
+</div>
+<!-- TRI-COLOR ANALOG METER SLIDER BAR -->
+<div class="relative w-full h-4 bg-surface-container-high border border-primary flex">
+<div class="w-1/3 h-full bg-error opacity-40"></div>
+<div class="w-1/3 h-full bg-on-tertiary-container opacity-40"></div>
+<div class="w-1/3 h-full bg-secondary"></div>
+<!-- POINTER THUMB TICK -->
+<div class="absolute top-0 bottom-0 w-2 bg-primary border-x border-on-primary" style="left: 82%;"></div>
+</div>
+<div class="flex justify-between text-[9px] font-label-sm text-outline">
+<span class="">AGITATED (-1.0)</span>
+<span class="">NEUTRAL (0.0)</span>
+<span class="">SATISFIED (+1.0)</span>
+</div>
+<div class="flex items-center justify-between border-t border-outline-variant pt-1 text-[11px] font-label-sm">
+<span class="text-outline">VELOCITY: MODERATE UPTURN</span>
+<button class="bg-surface border border-primary px-1.5 py-0.2 shadow-[1px_1px_0px_#1e1e1c] active:shadow-none">
+                RE-SAMPLE
+              </button>
+</div>
+</div>
+</div>
+<!-- COMPLIANCE RUNTIME CHECKLIST -->
+<div class="bg-surface-container-lowest border border-primary p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col gap-2">
+<div class="flex justify-between items-center border-b border-primary pb-1.5">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">
+              MANDATORY COMPLIANCE DISCLOSURES
+            </span>
+<span class="font-telemetry-dense text-telemetry-dense bg-surface-container border border-primary px-1.5">
+              4 OF 5 VERIFIED
+            </span>
+</div>
+<div class="flex flex-col gap-2 font-label-sm text-label-sm">
+<!-- ITEM 1 -->
+<div class="flex items-center justify-between p-1.5 bg-surface border border-outline-variant">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 border border-primary bg-primary flex items-center justify-center text-on-primary text-[10px] font-bold">
+                  ✓
+                </div>
+<span class="">Identity &amp; OTP Verified</span>
+</div>
+<span class="font-telemetry-dense text-secondary font-bold">VERIFIED 14s</span>
+</div>
+<!-- ITEM 2 -->
+<div class="flex items-center justify-between p-1.5 bg-surface border border-outline-variant">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 border border-primary bg-primary flex items-center justify-center text-on-primary text-[10px] font-bold">
+                  ✓
+                </div>
+<span class="">Call Recording Consent Disclosed</span>
+</div>
+<span class="font-telemetry-dense text-secondary font-bold">VERIFIED 28s</span>
+</div>
+<!-- ITEM 3 -->
+<div class="flex items-center justify-between p-1.5 bg-surface border border-outline-variant">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 border border-primary bg-primary flex items-center justify-center text-on-primary text-[10px] font-bold">
+                  ✓
+                </div>
+<span class="">Annual Fee Waiver Policy Stated</span>
+</div>
+<span class="font-telemetry-dense text-secondary font-bold">VERIFIED 114s</span>
+</div>
+<!-- ITEM 4 -->
+<div class="flex items-center justify-between p-1.5 bg-surface border border-outline-variant">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 border border-primary bg-primary flex items-center justify-center text-on-primary text-[10px] font-bold">
+                  ✓
+                </div>
+<span class="">Card Replacement TAT (3-5 Days)</span>
+</div>
+<span class="font-telemetry-dense text-secondary font-bold">VERIFIED 182s</span>
+</div>
+<!-- ITEM 5 (PENDING) -->
+<div class="flex items-center justify-between p-1.5 bg-surface-container-high border border-primary">
+<div class="flex items-center gap-2">
+<div class="w-3.5 h-3.5 border border-primary bg-surface flex items-center justify-center text-[10px]">
+<!-- EMPTY -->
+</div>
+<span class="font-bold text-on-surface">Final Grievance Escalation Window</span>
+</div>
+<span class="font-telemetry-dense text-on-tertiary-container font-bold animate-pulse">PENDING AGENT VOW</span>
+</div>
+</div>
+</div>
+<!-- RECOMMENDED COPILOT GUIDED RESPONSE -->
+<div class="bg-surface-container-lowest border border-primary flex-1 p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col justify-between">
+<div>
+<div class="bg-surface-container-high p-1.5 border border-primary flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 bg-secondary inline-block"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">
+                  RECOMMENDED AGENT RESPONSE [KB-8839-A]
+                </span>
+</div>
+<span class="font-telemetry-dense text-telemetry-dense font-bold text-secondary">
+                96.4% MATCH
+              </span>
+</div>
+<!-- INDEX CARD QUOTE WELL -->
+<div class="bg-surface-container-low border border-on-tertiary-container p-3 font-body-md text-body-md relative">
+<div class="absolute -top-2.5 right-2 bg-on-tertiary-container text-on-primary px-1.5 py-0 font-label-sm text-[9px] uppercase font-bold">
+                RETRIEVED INTENT SCRIPT
+              </div>
+<p class="text-primary italic leading-relaxed" id="copilot-suggested-text">
+                "Mr. Sharma, I have approved the immediate reversal of the ₹3,500 maintenance fee under Priority Privileges exemption code EX-771. Furthermore, your travel unblock is active on all international Visa POS terminals effective immediately."
+              </p>
+</div>
+</div>
+<!-- ACTION BUTTONS -->
+<div class="flex flex-col gap-2 mt-3">
+<div class="flex items-center gap-2">
+<button class="flex-1 bg-primary text-on-primary border border-primary py-2 px-3 font-label-md text-label-md tracking-wider flex items-center justify-center gap-2 shadow-[1px_1px_0px_#635f59] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" id="insert-script-btn">
+<span class="">➔</span> INSERT INTO RESPONSE
+              </button>
+<button class="bg-surface border border-primary py-2 px-3 font-label-md text-label-md shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" title="Synthesize Voice TTS">
+                🔊 SYNTHESIS
+              </button>
+</div>
+<div class="grid grid-cols-2 gap-2 text-center">
+<button class="bg-surface-container border border-primary py-1 font-label-sm text-label-sm hover:bg-surface-container-highest shadow-[1px_1px_0px_#1e1e1c] active:shadow-none">
+                ALT 02: MANUAL EXEMPTION
+              </button>
+<button class="bg-surface-container border border-primary py-1 font-label-sm text-label-sm hover:bg-surface-container-highest shadow-[1px_1px_0px_#1e1e1c] active:shadow-none">
+                ALT 03: ESCALATE TO DESK
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- CONSOLE 03: AUTO-SYNC RECORD & AUDIT LEDGER (3 COLS) -->
+<!-- ======================================================== -->
+<section class="col-span-12 lg:col-span-3 flex flex-col gap-4">
+<!-- AUTOMATED FIELD EXTRACTION PANEL -->
+<div class="bg-surface-container-lowest border border-primary p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col gap-2">
+<div class="bg-primary text-on-primary px-2 py-1 flex items-center justify-between font-label-sm text-label-sm">
+<span class="font-bold">CONSOLE 03 // AUTO-LEDGER</span>
+<span class="text-outline-variant font-telemetry-dense">SYNC: REALTIME</span>
+</div>
+<div class="flex flex-col gap-2 font-label-sm text-label-sm">
+<div class="flex flex-col border border-outline-variant p-1.5 bg-surface">
+<span class="text-outline text-[9px] uppercase">DISPATCH INCIDENT ID</span>
+<span class="font-telemetry-dense text-telemetry-dense font-bold text-primary">VX-INC-1974-9984B</span>
+</div>
+<div class="flex flex-col border border-outline-variant p-1.5 bg-surface">
+<span class="text-outline text-[9px] uppercase">ISSUE CATEGORY</span>
+<span class="font-bold text-primary">CARD_SERVICES / FEE_WAIVER</span>
+</div>
+<div class="flex flex-col border border-outline-variant p-1.5 bg-surface">
+<span class="text-outline text-[9px] uppercase">RESOLUTION STATUS</span>
+<span class="font-bold text-secondary flex items-center gap-1">
+<span class="w-2 h-2 bg-secondary inline-block"></span> RESOLVED_EXEMPTION_GRANTED
+              </span>
+</div>
+<div class="flex flex-col border border-outline-variant p-1.5 bg-surface">
+<span class="text-outline text-[9px] uppercase">CHURN RISK INDEX</span>
+<div class="flex items-center gap-2 mt-1">
+<div class="w-full bg-surface-container-high h-2.5 border border-primary">
+<div class="bg-secondary h-full" style="width: 14%;"></div>
+</div>
+<span class="font-telemetry-dense font-bold text-[10px]">14/100 (LOW)</span>
+</div>
+</div>
+<div class="flex flex-col border border-outline-variant p-1.5 bg-surface">
+<span class="text-outline text-[9px] uppercase">SCHEDULED AUDIT DATE</span>
+<span class="font-telemetry-dense text-telemetry-dense text-primary">1974-10-31 // QA-SAMPLING-04</span>
+</div>
+<button class="bg-surface border border-primary py-1.5 font-label-sm text-label-sm shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase">
+              SYNC TO ARCHIVAL CRM
+            </button>
+</div>
+</div>
+<!-- LAB DISPATCH SUMMARY MEMO CARD -->
+<div class="bg-surface-container-lowest border border-primary flex-1 p-3 shadow-[1px_1px_0px_#1e1e1c] flex flex-col justify-between">
+<div class="flex flex-col gap-2">
+<div class="border-b border-primary pb-1 flex justify-between items-center">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">
+                DISPATCH TELEMETRY MEMO
+              </span>
+<span class="font-telemetry-dense text-[9px] text-outline">CLASS: INTERNAL LAB</span>
+</div>
+<!-- MEMO RIBBON CONTENT -->
+<div class="bg-surface-container-high p-2.5 border border-outline-variant font-body-sm text-body-sm leading-relaxed text-on-surface">
+<div class="font-label-sm text-[10px] font-bold border-b border-outline-variant pb-1 mb-1 text-on-surface-variant">
+                ACTION ITEMS COMPLETED:
+              </div>
+<ul class="list-disc pl-4 space-y-1">
+<li class="">Travel exception rule TX-991 applied.</li>
+<li class="">Credit adjustment ₹3,500 queued on Ledger A.</li>
+<li class="">SMS telemetry confirmation triggered to caller mobile.</li>
+</ul>
+</div>
+<!-- EXPORT TOOLBAR -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="bg-surface border border-primary py-1 font-label-sm text-label-sm shadow-[1px_1px_0px_#1e1e1c] active:shadow-none hover:bg-surface-container-high flex items-center justify-center gap-1" id="view-report-btn">
+<span class="material-symbols-outlined text-[14px]">description</span> [LAB REPORT]
+              </button>
+<button class="bg-surface border border-primary py-1 font-label-sm text-label-sm shadow-[1px_1px_0px_#1e1e1c] active:shadow-none hover:bg-surface-container-high flex items-center justify-center gap-1" id="copy-memo-btn">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> COPY RAW MD
+              </button>
+</div>
+</div>
+<!-- SIGN & ARCHIVE DISPATCH STAMP -->
+<div class="border-t border-primary pt-3 flex flex-col gap-2">
+<div class="flex justify-between items-center text-[10px] font-label-sm">
+<span class="text-outline">OPERATOR STAMP:</span>
+<span class="font-bold text-primary">PRIYA_01 [CONFIRMED]</span>
+</div>
+<button class="bg-primary text-on-primary border border-primary py-2.5 font-label-md text-label-md tracking-wider shadow-[1px_1px_0px_#635f59] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase">
+              SIGN &amp; ARCHIVE SESSION
+            </button>
+</div>
+</div>
+</section>
+</div>
+<!-- HARDWARE MASTER CONTROL BAR (BOTTOM PINNED DOCK) -->
+<div class="w-full bg-surface-container-high border border-primary p-3 mt-4 shadow-[1px_1px_0px_#1e1e1c] flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">HARDWARE BUS CONTROL:</span>
+<span class="font-telemetry-dense text-telemetry-dense bg-surface border border-primary px-2 py-0.5">LINE #01 ACTIVE</span>
+</div>
+<div class="flex items-center gap-3">
+<!-- START CALL -->
+<button class="bg-secondary text-on-secondary border border-primary px-4 py-2 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 uppercase">
+<span class="">▶</span> START CALL
+        </button>
+<!-- END CALL (SIGNAL BRICK) -->
+<button class="bg-error text-on-error border border-primary px-4 py-2 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 uppercase">
+<span class="">■</span> END CALL
+        </button>
+<!-- USE REPLY -->
+<button class="bg-on-tertiary-container text-on-primary border border-primary px-4 py-2 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 uppercase">
+<span class="">⏵</span> USE REPLY
+        </button>
+<!-- RESET -->
+<button class="bg-surface border border-primary px-4 py-2 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 uppercase">
+<span class="">⟲</span> RESET
+        </button>
+</div>
+<div class="flex items-center gap-4 font-label-sm text-label-sm text-outline">
+<span class="">CHASSIS GROUND: OK</span>
+<span class="">•</span>
+<span class="">FUSE: 250V 2A FAST</span>
+</div>
+</div>
+</div>
+<!-- ======================================================== -->
+<!-- VINTAGE LABORATORY REPORT MODAL OVERLAY (AUTHENTIC PRINT) -->
+<!-- ======================================================== -->
+<div class="fixed inset-0 z-50 bg-tertiary/75 flex items-center justify-center p-4 hidden" id="report-modal">
+<div class="w-full max-w-4xl bg-surface border-2 border-primary shadow-[4px_4px_0px_#1e1e1c] max-h-[90vh] flex flex-col overflow-hidden">
+<!-- MODAL TOP BAR -->
+<div class="bg-primary text-on-primary px-4 py-2 flex items-center justify-between font-label-sm text-label-sm border-b border-primary">
+<span class="font-bold tracking-widest uppercase">LABORATORY TELEMETRY DISPATCH LOG // MODEL 770-LAB</span>
+<button class="text-on-primary font-bold hover:bg-surface-container hover:text-on-surface px-2 py-0.5 border border-on-primary" id="close-modal-btn">
+          [ESC / CLOSE]
+        </button>
+</div>
+<!-- PRINT DOCUMENT CONTENT (CONTINUOUS-FEED PAPER SIMULATION) -->
+<div class="p-6 overflow-y-auto flex flex-col gap-6 font-body-md text-on-surface bg-surface-bright">
+<!-- HEADER MASTHEAD -->
+<div class="flex justify-between items-start border-b-2 border-primary pb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary text-on-primary flex items-center justify-center font-headline-lg font-bold">
+              VX
+            </div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold tracking-tight">VOXRELAY ACOUSTIC RESEARCH LABS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">DIVISION OF TELECOMMUNICATIONS &amp; PROTOCOL FORENSICS</span>
+</div>
+</div>
+<div class="text-right font-telemetry-dense text-telemetry-dense">
+<div class="font-bold">REPORT SERIAL: 1974-DOC-9884</div>
+<div class="text-outline">EMISSION: CLASS-A 48kHz</div>
+</div>
+</div>
+<!-- METADATA RACK MATRIX -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 bg-surface-container border border-primary p-3 font-label-sm text-label-sm">
+<div>
+<span class="text-outline block text-[9px]">CALLER REF</span>
+<span class="font-bold">#CUST-88392</span>
+</div>
+<div>
+<span class="text-outline block text-[9px]">PRIMARY OPERATOR</span>
+<span class="font-bold">PRIYA SHARMA (AGT_01)</span>
+</div>
+<div>
+<span class="text-outline block text-[9px]">SESSION DURATION</span>
+<span class="font-bold text-error">00:04:18.4</span>
+</div>
+<div>
+<span class="text-outline block text-[9px]">DISPATCH TIMESTAMP</span>
+<span class="font-bold font-telemetry-dense">1974-10-24 14:32Z</span>
+</div>
+</div>
+<!-- INCIDENT SYNOPSIS -->
+<div class="flex flex-col gap-1 border border-primary p-3 bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary border-b border-primary pb-1">
+            01. INCIDENT SYNOPSIS &amp; INFERRED INTENT
+          </span>
+<p class="font-body-md text-body-md text-on-surface pt-2">
+            The subscriber engaged the laboratory relay console reporting an anomalous card transaction refusal in Munich, Germany, accompanied by a contested periodic maintenance fee levy (₹3,500). Dual acoustic diarization confirmed rapid tension deflation upon execution of the Priority Exemption waiver script.
+          </p>
+</div>
+<!-- ACOUSTIC METRICS GRID -->
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">
+            02. ACOUSTIC METRICS &amp; DIARIZATION PERFORMANCE
+          </span>
+<div class="grid grid-cols-3 gap-3 text-center border border-primary p-3 bg-surface-container">
+<div class="border border-outline-variant p-2 bg-surface">
+<span class="text-outline text-[9px] font-label-sm uppercase block">RMS LEVEL AVERAGE</span>
+<span class="font-telemetry-dense text-telemetry-readout font-bold text-secondary">-14.2 dB</span>
+</div>
+<div class="border border-outline-variant p-2 bg-surface">
+<span class="text-outline text-[9px] font-label-sm uppercase block">SPEECH COHERENCE</span>
+<span class="font-telemetry-dense text-telemetry-readout font-bold text-primary">98.4%</span>
+</div>
+<div class="border border-outline-variant p-2 bg-surface">
+<span class="text-outline text-[9px] font-label-sm uppercase block">PCI REDACTIONS</span>
+<span class="font-telemetry-dense text-telemetry-readout font-bold text-error">2 BADGES</span>
+</div>
+</div>
+</div>
+<!-- STATUTORY COMPLIANCE TABLE -->
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">
+            03. STATUTORY COMPLIANCE RECORD
+          </span>
+<table class="w-full border border-primary text-left font-label-sm text-label-sm">
+<thead class="bg-primary text-on-primary">
+<tr>
+<th class="p-2 border-r border-outline">REQUIREMENT</th>
+<th class="p-2 border-r border-outline">ELAPSED OFFSET</th>
+<th class="p-2">STATUS</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-primary bg-surface">
+<tr>
+<td class="p-2 border-r border-primary">Consent to Telemetry Logging</td>
+<td class="p-2 border-r border-primary font-telemetry-dense">00:00:28.1</td>
+<td class="p-2 text-secondary font-bold">COMPLIANT // VERIFIED</td>
+</tr>
+<tr>
+<td class="p-2 border-r border-primary">Cryptographic Identity Vetting</td>
+<td class="p-2 border-r border-primary font-telemetry-dense">00:00:14.6</td>
+<td class="p-2 text-secondary font-bold">COMPLIANT // VERIFIED</td>
+</tr>
+<tr>
+<td class="p-2 border-r border-primary">Annual Maintenance Fee Exemption Rule</td>
+<td class="p-2 border-r border-primary font-telemetry-dense">00:01:54.2</td>
+<td class="p-2 text-secondary font-bold">COMPLIANT // WAIVED</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- ACTIONS DISPATCH TABLE & LAB STAMP -->
+<div class="flex justify-between items-end border-t-2 border-primary pt-4">
+<div class="flex flex-col gap-1 font-label-sm text-label-sm">
+<span class="font-bold">AUTHENTICATION HASH:</span>
+<span class="font-telemetry-dense text-[10px] text-outline">SHA256: e8b32f9104aa80bcde2910fa89b21104e771c</span>
+</div>
+<!-- MECHANICAL STAMP BOX -->
+<div class="border-2 border-primary p-2 text-center rotate-[-2deg] bg-surface-container-high">
+<div class="font-label-sm text-[10px] tracking-widest text-primary font-bold">VOXRELAY LAB CERTIFIED</div>
+<div class="font-telemetry-dense text-secondary text-sm font-bold uppercase">AUTHENTICATED</div>
+<div class="font-label-sm text-[9px] text-outline">STAMP: 1974-OCT-24</div>
+</div>
+</div>
+</div>
+<!-- MODAL FOOTER ACTION BAR -->
+<div class="bg-surface-container-high px-4 py-2 border-t border-primary flex justify-end gap-3">
+<button class="bg-surface border border-primary px-4 py-1.5 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#1e1e1c] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" onclick="window.print()">
+          PRINT TERMINAL COPY
+        </button>
+<button class="bg-primary text-on-primary border border-primary px-4 py-1.5 font-label-sm text-label-sm font-bold shadow-[1px_1px_0px_#635f59] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none uppercase" id="close-modal-footer-btn">
+          ACKNOWLEDGE &amp; CLOSE
+        </button>
+</div>
+</div>
+</div>
+<!-- SCRIPT FOR TACTILE MICRO-INTERACTIONS AND HARDWARE SIMULATION -->
+<script>
+    (function initLabCockpit() {
+      // 1. Clock incrementation
+      const utcEl = document.getElementById('utc-clock');
+      const timerEl = document.getElementById('call-timer');
+      let seconds = 258.4;
+
+      setInterval(() => {
+        const now = new Date();
+        const hrs = String(now.getUTCHours()).padStart(2, '0');
+        const mins = String(now.getUTCMinutes()).padStart(2, '0');
+        const secs = String(now.getUTCSeconds()).padStart(2, '0');
+        const ms = String(now.getUTCMilliseconds()).padStart(3, '0');
+        if (utcEl) {
+          utcEl.innerText = `UTC ${hrs}:${mins}:${secs}.${ms}`;
+        }
+
+        seconds += 0.1;
+        const callMins = String(Math.floor(seconds / 60)).padStart(2, '0');
+        const callSecs = String(Math.floor(seconds % 60)).padStart(2, '0');
+        const callSub = Math.floor((seconds % 1) * 10);
+        if (timerEl) {
+          timerEl.innerText = `00:${callMins}:${callSecs}.${callSub}`;
+        }
+      }, 100);
+
+      // 2. VU Meter Fluctuations
+      const chA = document.getElementById('meter-ch-a');
+      const chB = document.getElementById('meter-ch-b');
+      const dbA = document.getElementById('agent-db-val');
+      const dbB = document.getElementById('caller-db-val');
+
+      function updateMeters() {
+        if (!chA || !chB) return;
+        const countA = Math.floor(10 + Math.random() * 8);
+        const countB = Math.floor(12 + Math.random() * 9);
+
+        // Update CH-A
+        Array.from(chA.children).forEach((child, idx) => {
+          if (idx < countA) {
+            child.className = idx > 18 ? 'bg-error h-full' : (idx > 13 ? 'bg-on-tertiary-container h-full' : 'bg-secondary h-full');
+          } else {
+            child.className = 'bg-surface-dim opacity-20 h-full';
+          }
+        });
+        if (dbA) dbA.innerText = `-${(30 - countA * 1.1).toFixed(1)} dB RMS`;
+
+        // Update CH-B
+        Array.from(chB.children).forEach((child, idx) => {
+          if (idx < countB) {
+            child.className = idx > 18 ? 'bg-error h-full' : (idx > 13 ? 'bg-on-tertiary-container h-full' : 'bg-secondary h-full');
+          } else {
+            child.className = 'bg-surface-dim opacity-20 h-full';
+          }
+        });
+        if (dbB) dbB.innerText = `-${(30 - countB * 1.05).toFixed(1)} dB RMS`;
+      }
+      setInterval(updateMeters, 250);
+
+      // 3. Modal Wiring
+      const modal = document.getElementById('report-modal');
+      const openBtn = document.getElementById('view-report-btn');
+      const closeBtn = document.getElementById('close-modal-btn');
+      const closeFooterBtn = document.getElementById('close-modal-footer-btn');
+
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', () => modal.classList.remove('hidden'));
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', () => modal.classList.add('hidden'));
+      }
+      if (closeFooterBtn && modal) {
+        closeFooterBtn.addEventListener('click', () => modal.classList.add('hidden'));
+      }
+
+      // 4. Insert response into transcript
+      const insertBtn = document.getElementById('insert-script-btn');
+      const transcriptFeed = document.getElementById('transcript-feed');
+      const scriptText = document.getElementById('copilot-suggested-text');
+
+      if (insertBtn && transcriptFeed && scriptText) {
+        insertBtn.addEventListener('click', () => {
+          const entry = document.createElement('div');
+          entry.className = 'bg-surface p-2 border-l-4 border-secondary border border-outline-variant';
+          entry.innerHTML = `
+            <div class="flex justify-between items-center font-label-sm text-label-sm mb-1 text-on-surface-variant">
+              <span class="font-bold text-secondary">CH-A [DISPATCH] // AGENT 01 (PRIYA)</span>
+              <span class="font-telemetry-dense text-[10px]">INJECTED SCRIPT</span>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface">
+              ${scriptText.innerText.replace(/"/g, '')}
+            </p>
+          `;
+          transcriptFeed.appendChild(entry);
+          transcriptFeed.scrollTop = transcriptFeed.scrollHeight;
+          insertBtn.innerText = '✓ INJECTED INTO RELAY';
+          setTimeout(() => {
+            insertBtn.innerHTML = '<span>➔</span> INSERT INTO RESPONSE';
+          }, 2000);
+        });
+      }
+
+      // 5. Copy Memo
+      const copyBtn = document.getElementById('copy-memo-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          navigator.clipboard.writeText('VOXRELAY LAB REPORT #1974-DOC-9884\nIssue: CARD_SERVICES / FEE_WAIVER\nStatus: RESOLVED_EXEMPTION_GRANTED\nCaller: #CUST-88392');
+          copyBtn.innerText = 'COPIED!';
+          setTimeout(() => copyBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]">content_copy</span> COPY RAW MD', 1500);
+        });
+      }
+    })();
+  </script>
+</div></main></div>
+
+</body></html>
