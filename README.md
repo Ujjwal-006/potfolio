@@ -24,7 +24,7 @@ I build AI systems and full-stack apps people actually use — from real-time YO
   Shipped 13 public repositories spanning Gemini productivity copilots, YOLOv8 object detection, transport ticketing, and document utilities.
 - **Hackathons** — NASA Space Apps · Adobe Univ. · Google Vibe to Ship *(Ranked `#155 / 460` teams at Google Hackathon)*
 - **Certifications** — ISRO Machine Learning (Geo Data) · Oracle Agentic AI
-- **Education** — B.Tech in CSE (AI & ML), *Sandip University, Nashik* (`CGPA 8.0 / 10.0`, Class of 2028)  
+- **Education** — B.Tech in CSE (AI & ML), *Sandip University, Nashik* (`CGPA 8.0 / 10.0`, Class of 2029)  
   Core focus in machine learning, data structures & algorithms, classical AI search, and neural networks built from scratch.
 
 ---
