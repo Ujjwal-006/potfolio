@@ -1,29 +1,12 @@
 {
-  "buildCommand": "pip install --break-system-packages -r requirements.txt",
-  "devCommand": "uvicorn main:app --reload",
-  "installCommand": "pip install --break-system-packages -r requirements.txt",
   "framework": null,
-  "cleanUrls": false,
-  "functions": {
-    "api/index.py": {
-      "maxDuration": 30
-    }
-  },
-  "rewrites": [
-    { "source": "/", "destination": "/index.html" },
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/projects", "destination": "/projects.html" },
-    { "source": "/career-stats", "destination": "/career-stats.html" },
-    { "source": "/experience", "destination": "/experience.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/attributes", "destination": "/attributes.html" },
-    { "source": "/api/(.*)", "destination": "/api/index.py" }
-  ],
+  "cleanUrls": true,
+  "outputDirectory": "public",
   "headers": [
     {
       "source": "/static/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
       ]
     }
   ]

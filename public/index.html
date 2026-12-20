@@ -1,568 +1,1965 @@
 <!DOCTYPE html>
-<html
-  class="dark"
-  lang="en"
-  style=""
->
-  <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
-      rel="stylesheet"
-    >
-    <link href="https://fonts.googleapis.com" rel="preconnect">
-    <link
-      crossorigin=""
-      href="https://fonts.gstatic.com"
-      rel="preconnect"
-    >
-    <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Chivo:wght@400;600&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap"
-      rel="stylesheet"
-    >
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    >
-    <style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-fixed-variant":"#065226","surface":"#131313","outline-variant":"#5c403f","surface-tint":"#ffb3b1","primary-fixed-dim":"#ffb3b1","background":"#131313","primary-fixed":"#ffdad8","on-error":"#690005","surface-variant":"#353534","on-secondary-container":"#584200","outline":"#ac8887","surface-dim":"#131313","tertiary-fixed-dim":"#91d69d","surface-bright":"#3a3939","inverse-primary":"#bf0229","on-secondary-fixed":"#251a00","surface-container-low":"#1c1b1b","on-surface":"#e5e2e1","error-container":"#93000a","on-background":"#e5e2e1","on-primary-container":"#ffdad8","secondary-fixed-dim":"#f6bf22","on-tertiary":"#003917","tertiary":"#91d69d","primary":"#ffb3b1","surface-container-highest":"#353534","tertiary-fixed":"#acf3b7","on-tertiary-container":"#abf2b6","tertiary-container":"#2e7141","on-primary":"#680011","secondary":"#ffc72c","on-tertiary-fixed":"#00210b","on-surface-variant":"#e5bdbb","on-primary-fixed":"#410007","on-secondary-fixed-variant":"#5a4300","surface-container":"#201f1f","inverse-surface":"#e5e2e1","secondary-container":"#e0ac00","secondary-fixed":"#ffdf99","error":"#ffb4ab","inverse-on-surface":"#313030","surface-container-high":"#2a2a2a","surface-container-lowest":"#0e0e0e","on-secondary":"#3f2e00","on-error-container":"#ffdad6","on-primary-fixed-variant":"#92001c","primary-container":"#c8102e"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-2xs":"0.125rem","space-2xl":"3rem","space-xs":"0.25rem","space-xl":"2rem","margin-desktop":"3rem","margin-tablet":"2rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-md":"1rem","gutter-desktop":"1.5rem","margin-mobile":"1rem","space-3xl":"4.5rem","space-sm":"0.5rem"},"fontFamily":{"body-lg":["Chivo"],"display-lg":["Barlow Condensed"],"display-xl-mobile":["Barlow Condensed"],"headline-sm":["Barlow Condensed"],"headline-lg":["Barlow Condensed"],"label-sm":["JetBrains Mono"],"body-sm":["Chivo"],"label-lg":["Barlow Condensed"],"display-lg-mobile":["Barlow Condensed"],"label-md":["JetBrains Mono"],"headline-lg-mobile":["Barlow Condensed"],"display-xl":["Barlow Condensed"],"body-md":["Chivo"],"headline-md":["Barlow Condensed"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"60px","letterSpacing":"-0.01em","fontWeight":"800"}],"display-xl-mobile":["48px",{"lineHeight":"50px","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-sm":["20px",{"lineHeight":"26px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"42px","letterSpacing":"0.01em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.1em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-lg":["15px",{"lineHeight":"18px","letterSpacing":"0.08em","fontWeight":"700"}],"display-lg-mobile":["36px",{"lineHeight":"40px","letterSpacing":"0em","fontWeight":"800"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"0.01em","fontWeight":"700"}],"display-xl":["84px",{"lineHeight":"84px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"30px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script>
-  </head>
-  <body
-    class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased selection:bg-secondary selection:text-on-secondary"
-  >
-    <aside
-      class="fixed left-0 top-0 h-full w-48 z-50 flex flex-col justify-between p-space-md text-on-primary-container "  style="background-color: red";
-    >
-      <div class="flex flex-col items-center pt-space-xs px-space-md">
-        <div class="w-36 h-36 rounded-full bg-surface-container-lowest ring-1 ring-secondary/30 flex items-center justify-center shadow-[0_1px_8px_rgba(0,0,0,0.04)] overflow-hidden">
-          <img
-            src="/static/logo-transparent.png"
-            alt="Club Crest"
-            class="w-full h-full object-contain p-space-2xs transition-transform hover:scale-105"
-          >
-        </div>
-      </div>
-      <div
-        class="flex-1 flex flex-col justify-center w-full"
-      >
-        <nav
-          class="w-full flex flex-col gap-space-xs"
-          data-active-classes="bg-surface-container-lowest text-secondary rounded-full shadow-[0_1px_8px_rgba(0,0,0,0.04)]"
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujjwal Turkar — AI Systems &amp; Full-Stack Portfolio</title>
+  <meta name="description" content="Ujjwal Turkar — AI &amp; ML engineering undergrad and full-stack builder shipping real-time computer vision, Gemini-powered agents, voice RAG systems, and crisp web products." />
+
+  <!-- Google Fonts: Instrument Serif, Pinyon Script, Plus Jakarta Sans, Caveat, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FBFAF7',
+            ink: '#121621',
+            cobalt: '#1E3A8A',
+            cobaltBright: '#2541B2',
+            slateMuted: '#64748B',
+            hairline: '#E8E4DA',
+            sticky: '#FEF9E7',
+            stickyPin: '#F5C451',
+            wax: '#991B1B',
+          },
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            calligraphy: ['"Pinyon Script"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Three.js CDN (native rAF + scroll + ResizeObserver ink engine; no unused GSAP overhead) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <style>
+    :root {
+      --paper: #FBFAF7;
+      --ink: #121621;
+      --cobalt: #1E3A8A;
+      --cobalt-bright: #2541B2;
+      --muted: #64748B;
+      --hairline: #E8E4DA;
+      --sticky: #FEF9E7;
+      --sticky-pin: #F5C451;
+      --wax: #991B1B;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ultra-subtle archival paper grain */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Graph paper surface for Work notebook cards */
+    .graph-paper {
+      background-color: #FFFFFF;
+      background-image:
+        linear-gradient(to right, rgba(30, 58, 138, 0.048) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 58, 138, 0.048) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+
+    /* Cream lined sticky note */
+    .lined-sticky {
+      background-color: var(--sticky);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 31px,
+        rgba(196, 162, 82, 0.22) 31px,
+        rgba(196, 162, 82, 0.22) 32px
+      );
+      background-position: 0 22px;
+    }
+
+    /* Continuous full-page SVG ink line */
+    #continuous-ink-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      pointer-events: none;
+      z-index: 12;
+      overflow: hidden;
+    }
+
+    /* 3D Fountain Pen viewport canvas */
+    #pen-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 45;
+    }
+
+    /* Hero freehand drawing canvas */
+    #hero-draw-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 18;
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    /* Sticky glass-paper navbar */
+    .nav-paper {
+      background: rgba(251, 250, 247, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(232, 228, 218, 0.7);
+    }
+
+    /* Tilted Work cards with top corner color tab */
+    .project-card {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: center center;
+    }
+    .project-card:hover {
+      transform: rotate(0deg) translateY(-10px) scale(1.02) !important;
+      box-shadow: 0 28px 50px -22px rgba(18, 22, 33, 0.24), 0 8px 18px -10px rgba(30, 58, 138, 0.14);
+      z-index: 10;
+    }
+
+    /* Top tab / masking tape strip */
+    .card-tab {
+      position: absolute;
+      top: -9px;
+      left: 18px;
+      height: 18px;
+      padding: 0 10px;
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      box-shadow: 0 2px 4px rgba(18, 22, 33, 0.08);
+    }
+
+    /* Hanging paper tags on the horizontal ink wire */
+    .hanging-tag {
+      transform-origin: top center;
+      will-change: transform;
+      cursor: pointer;
+    }
+    .hanging-tag::before {
+      content: '';
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1.5px;
+      height: 20px;
+      background: #121621;
+      opacity: 0.5;
+    }
+
+    /* Hide scrollbar for marquee */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Tactile deep crimson wax seal */
+    .wax-seal {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      border-radius: 49% 51% 48% 52% / 51% 47% 53% 49%;
+      background: radial-gradient(circle at 34% 28%, #C82323 0%, #991B1B 50%, #650F0F 100%);
+      box-shadow:
+        0 18px 34px -10px rgba(101, 15, 15, 0.48),
+        inset 0 3px 7px rgba(255, 220, 220, 0.28),
+        inset 0 -7px 12px rgba(55, 6, 6, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(-7deg);
+      transition: transform 0.35s ease;
+    }
+    .wax-seal:hover {
+      transform: rotate(-1deg) scale(1.05);
+    }
+    .wax-seal::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 52% 48% 53% 47% / 47% 53% 48% 52%;
+      border: 3px solid rgba(127, 29, 29, 0.55);
+      filter: blur(1px);
+      pointer-events: none;
+    }
+    .wax-seal-inner {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 228, 228, 0.26);
+      box-shadow:
+        inset 0 2px 5px rgba(55, 6, 6, 0.65),
+        0 1px 1px rgba(255, 210, 210, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Thin minimal circular process badge */
+    .process-badge {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1.5px solid #121621;
+      background: var(--paper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    /* Sticky note checkboxes */
+    .sticky-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 15px;
+      height: 15px;
+      border: 1.4px solid #8A6D3B;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.72);
+      display: grid;
+      place-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .sticky-check:checked {
+      background: #1E3A8A;
+      border-color: #1E3A8A;
+    }
+    .sticky-check:checked::after {
+      content: '✓';
+      color: #FEF9E7;
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    /* Slide-over drawer transitions */
+    #case-drawer-backdrop, #contact-modal-backdrop {
+      transition: opacity 0.28s ease;
+    }
+    #case-drawer-panel {
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    ::selection {
+      background: rgba(30, 58, 138, 0.14);
+      color: #121621;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .project-card, .wax-seal, #case-drawer-panel { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="relative bg-paper text-ink">
+
+  <!-- Archival Paper Grain -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Real-time 3D Fountain Pen Fixed Canvas -->
+  <canvas id="pen-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Minimal Navbar -->
+  <header class="sticky top-0 z-50 nav-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
+      <a href="#hero" class="font-script text-[1.65rem] font-semibold text-ink hover:text-cobalt transition-colors leading-none">
+        Ujjwal
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-ink/75" aria-label="Primary navigation">
+        <a href="#about" class="hover:text-ink transition-colors">About</a>
+        <a href="#journey" class="hover:text-ink transition-colors">Journey</a>
+        <a href="#process" class="hover:text-ink transition-colors">Process</a>
+        <a href="#work" class="hover:text-ink transition-colors">Work</a>
+        <a href="#repos" class="hover:text-ink transition-colors">Repos</a>
+        <a href="#contact" class="hover:text-ink transition-colors">Contact</a>
+        <button
+          id="nav-cta-btn"
+          type="button"
+          class="ml-1 px-4 py-1.5 rounded-full bg-ink text-paper text-xs font-semibold hover:bg-cobalt transition-colors"
         >
-          <a
-            class="flex items-center justify-center px-space-md py-space-sm text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider transition-colors hover:text-on-surface"
-            data-path="home"
-            href="/"
-          >
-            HOME
-          </a>
-          <a
-            class="flex items-center justify-center px-space-md py-space-sm text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider transition-colors hover:text-on-surface"
-            data-path="about"
-            href="/about"
-          >
-            ABOUT
-          </a>
-          <a
-            class="flex items-center justify-center px-space-md py-space-sm text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider transition-colors hover:text-on-surface"
-            data-path="projects"
-            href="/projects"
-          >
-            PROJECTS
-          </a>
-          <a
-            class="flex items-center justify-center px-space-md py-space-sm text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider transition-colors hover:text-on-surface"
-            data-path="experience"
-            href="/experience"
-          >
-            EXPERIENCE
-          </a>
-          <a
-            class="flex items-center justify-center px-space-md py-space-sm text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider transition-colors hover:text-on-surface"
-            data-path="contact"
-            href="/contact"
-          >
-            CONTACT
-          </a>
-        </nav>
-      </div>
-    </aside>
-    <div class="pl-48">
-      <header
-        class="fixed top-0 left-48 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"
+          Let's talk &rarr;
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="md:hidden p-1.5 rounded-md border border-hairline text-ink"
       >
-        <div class="flex items-center gap-space-md">
-          <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse">
-          </span>
-          <span
-            class="font-label-md text-label-md uppercase tracking-wider text-on-surface"
+        <svg id="menu-icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg id="menu-icon-close" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-hairline bg-paper/95 backdrop-blur-md px-6 py-4 space-y-2.5 text-sm font-medium">
+      <a href="#about" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">About</a>
+      <a href="#journey" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">Journey</a>
+      <a href="#process" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">Process</a>
+      <a href="#work" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">Work</a>
+      <a href="#repos" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">Repos</a>
+      <a href="#contact" class="mobile-nav-link block py-1 text-ink/85 hover:text-cobalt">Contact</a>
+      <button
+        id="mobile-cta-btn"
+        type="button"
+        class="w-full mt-2 px-4 py-2 rounded-full bg-ink text-paper text-xs font-semibold hover:bg-cobalt transition-colors"
+      >
+        Let's talk &rarr;
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Page Container (holds the continuous scroll-driven SVG ink path) -->
+  <main id="page-root" class="relative z-10 overflow-x-clip">
+
+    <!-- Full-page Scroll-Driven Continuous SVG Ink Line -->
+    <svg id="continuous-ink-svg" aria-hidden="true">
+      <path
+        id="continuous-ink-path"
+        fill="none"
+        stroke="#1E3A8A"
+        stroke-width="1.45"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        opacity="0.72"
+      />
+      <circle id="ink-nib-dot" r="2.6" fill="#1E3A8A" opacity="0" />
+    </svg>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 1 — HERO (Refined Delicate Calligraphy + Draw Layer) -->
+    <!-- ============================================================ -->
+    <section
+      id="hero"
+      class="relative min-h-[calc(100vh-3.5rem)] flex flex-col justify-center items-center px-5 sm:px-8 pt-8 pb-12 overflow-hidden select-none"
+    >
+      <!-- Interactive Freehand Hero Drawing Canvas -->
+      <canvas id="hero-draw-canvas" aria-label="Draw ink strokes freely in the hero area"></canvas>
+
+      <!-- Subtle clear ink button (visible once user draws) -->
+      <button
+        id="clear-ink-btn"
+        type="button"
+        class="absolute top-4 right-5 sm:right-8 z-30 hidden items-center gap-1.5 px-3 py-1.5 rounded-full bg-paper/95 border border-hairline text-[11px] font-mono text-slateMuted hover:text-ink hover:border-cobalt/50 shadow-sm transition-all"
+      >
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M3 6h18M8 6V4h8v2m-9 0l1 14h8l1-14"/>
+        </svg>
+        clear ink
+      </button>
+
+      <!-- Hero Content -->
+      <div class="relative z-20 w-full max-w-4xl mx-auto text-center pointer-events-none flex flex-col items-center">
+        <p class="font-serif italic text-lg sm:text-xl text-ink/75 tracking-wide mb-0 sm:-mb-5 self-center sm:-ml-64">
+          Hi, I'm Ujjwal Turkar
+        </p>
+
+        <!-- Centerpiece Delicate Fountain-Pen Calligraphy SVG ("portfolio") -->
+        <div id="hero-word-wrap" class="relative w-full max-w-[780px] mx-auto my-0">
+          <svg
+            id="hero-portfolio-svg"
+            viewBox="0 0 920 265"
+            class="w-full h-auto overflow-visible"
+            role="img"
+            aria-label="portfolio"
           >
-            THE OFFICIAL DIGITAL PORTFOLIO // Ujjwal
-          </span>
+            <defs>
+              <clipPath id="calligraphy-clip">
+                <rect id="calligraphy-clip-rect" x="0" y="0" width="920" height="265" />
+              </clipPath>
+              <linearGradient id="nibInkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0F1F4B" />
+                <stop offset="50%" stop-color="#1E3A8A" />
+                <stop offset="100%" stop-color="#162962" />
+              </linearGradient>
+            </defs>
+
+            <g clip-path="url(#calligraphy-clip)">
+              <text
+                x="460"
+                y="186"
+                text-anchor="middle"
+                fill="url(#nibInkGrad)"
+                font-family="'Pinyon Script', 'Great Vibes', 'Apple Chancery', 'Brush Script MT', 'Instrument Serif', Georgia, cursive"
+                font-size="218"
+                letter-spacing="-2"
+              >portfolio</text>
+              <!-- Graceful thin tail flourish flowing out of final 'o' -->
+              <path
+                id="hero-tail-flourish"
+                d="M 762 126 C 818 104, 868 122, 858 164 C 846 212, 742 232, 650 206 C 618 197, 588 188, 560 198"
+                fill="none"
+                stroke="#1E3A8A"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                opacity="0.72"
+              />
+            </g>
+          </svg>
         </div>
-        <div class="flex items-center gap-space-lg">
-          <div class="flex items-center gap-space-sm">
-            <a
-              class="px-space-md py-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg uppercase tracking-wider rounded-lg transition-colors"
-              data-path="download-cv"
-              href="/api/download-cv"
-            >
-              DOWNLOAD CV
-            </a>
-            <a
-              class="px-space-md py-space-xs bg-primary-container hover:bg-inverse-primary text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider rounded-lg transition-colors"
-              data-path="contact"
-              href="/contact"
-            >
-              CONTACT
-            </a>
-            <div
-              class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"
-            >
-              <span class="material-symbols-outlined text-on-primary text-[18px]">
-                person
-              </span>
-            </div>
+
+        <h1 class="font-serif italic text-3xl sm:text-[2.75rem] leading-[1.15] text-ink tracking-tight -mt-1 sm:-mt-3">
+          I build AI systems &amp; full-stack apps people actually use.
+        </h1>
+
+        <p class="mt-4 max-w-md mx-auto text-[13px] sm:text-sm text-slateMuted leading-relaxed">
+          AI &amp; ML engineering undergrad and full-stack builder. Shipping real-time computer vision, Gemini-powered agents, and crisp web products from scratch.
+        </p>
+
+        <!-- Clean Pill Actions -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3 pointer-events-auto">
+          <a
+            href="#work"
+            class="px-5 py-2.5 rounded-full bg-cobalt text-white text-xs sm:text-[13px] font-semibold shadow-sm hover:bg-cobaltBright transition-all hover:-translate-y-0.5"
+          >
+            Explore my work
+          </a>
+          <a
+            href="https://github.com/Ujjwal-006"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-5 py-2.5 rounded-full bg-paper border border-ink/20 text-ink text-xs sm:text-[13px] font-semibold hover:border-cobalt hover:text-cobalt transition-all hover:-translate-y-0.5 inline-flex items-center gap-1"
+          >
+            <span id="hero-repo-count-label">GitHub &middot; 13 repos</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Subtle Handwritten Micro-Note at Bottom -->
+      <div class="relative z-20 mt-10 sm:mt-16 text-center flex flex-col items-center gap-3 pointer-events-none">
+        <p class="font-script text-lg sm:text-xl text-slateMuted/90 px-2">
+          psst... draw anywhere up here, then scroll! the pen keeps going.
+        </p>
+        <a
+          href="#about"
+          class="md:hidden pointer-events-auto inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-paper/95 border border-hairline text-[11px] font-mono text-ink/80 shadow-sm active:scale-95 transition-transform"
+        >
+          scroll down &darr;
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 2 — ABOUT ME + TILTED "RIGHT NOW" STICKY NOTE        -->
+    <!-- ============================================================ -->
+    <section id="about" class="relative z-20 max-w-5xl mx-auto px-5 sm:px-8 py-24 sm:py-32">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+
+        <!-- Left Column -->
+        <div class="lg:col-span-7">
+          <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-4">&mdash; ABOUT ME</p>
+          <h2 class="font-serif italic text-[2.65rem] sm:text-[3.5rem] text-ink leading-[1.06] mb-6">
+            Part engineer, part builder, fully curious.
+          </h2>
+          <p class="text-[14px] sm:text-[15px] text-ink/75 leading-relaxed max-w-xl">
+            I'm pursuing a B.Tech in Computer Science &amp; Engineering (AI &amp; ML) at <span class="font-medium text-ink">Sandip University, Nashik</span> (CGPA 8.0 / 10.0, Class of 2028). Most days I'm shipping end-to-end systems&mdash;combining Gemini multi-agent workflows, real-time YOLOv8 computer vision pipelines, voice RAG analytics, and crisp full-stack web apps.
+          </p>
+
+          <!-- Compact Outlined Pill Row -->
+          <div class="mt-7 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">AI/ML Systems</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">Computer Vision</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">RAG &amp; Voice AI</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">Full-Stack</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">FastAPI</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">Next.js</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">TypeScript</span>
+            <span class="px-3 py-1 rounded-full border border-ink/15 bg-white/80 text-[11px] font-medium text-ink/80">Python</span>
           </div>
         </div>
-      </header>
-      <main class="relative pt-16 bg-surface-container-lowest min-h-screen">
-        <div class="flex flex-col w-full">
-          <div class="p-space-md lg:p-space-lg w-full max-w-[1440px] mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-space-md min-h-[640px]">
-              <!-- Tile 1 — Featured Matchday Hero Banner -->
-              <section
-                class="col-span-1 md:col-span-2 md:row-span-2 relative overflow-hidden rounded-lg bg-surface-container-low shadow-2xl flex flex-col justify-between group"
-              >
-                <!-- Background Layer: Stadium Floodlights & Crimson Flare with Ken Burns Zoom -->
-                <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-                  <div
-                    class="w-full h-full bg-cover bg-center transition-transform duration-[4000ms] ease-out group-hover:scale-105"
-                    data-alt="Cinematic night match atmosphere at Anfield stadium under blazing floodlights, roaring Kop terrace silhouettes shrouded in dramatic red atmospheric pyro haze and deep obsidian shadows, high contrast editorial photography with electric crimson edge illumination and subtle motion grain."
-                    style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDt__U4qJ2dN6DnV33vASMNJmu0dQwjv9MhWHjGN0CAQW1pKoPkyit1VMoR0fXpnRCe-5jMwYf0uhaQSc7rRhYP5hKdAvTe252SCy6Hx59ug5X22463XNsu6ZpeU2mx-GIonpBJt-tUry25EqxApWXo55Czg6W3TQlW_v1gQ_Pt8Twx428AMH-ykWLg4-HeWaNIyw1S0pjy31b3tYBZv3AZJooBUYbzZCISiSIIdY_nA6X28OXJ7h49&quot;);"
-                  >
-                  </div>
-                  <!-- Editorial Scrim Layers -->
-                  <div
-                    class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/80 to-transparent"
-                  >
-                  </div>
-                  <div
-                    class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/70 to-primary-container/20 mix-blend-multiply"
-                  >
-                  </div>
-                  <!-- Tactical Pitch Markings SVG Trace (Ambient Broadcast Grid) -->
-                  <svg
-                    class="absolute inset-0 w-full h-full opacity-10 text-on-surface pointer-events-none"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <line
-                      stroke-dasharray="4 8"
-                      x1="10%"
-                      x2="10%"
-                      y1="0"
-                      y2="100%"
-                    >
-                    </line>
-                    <line
-                      x1="50%"
-                      x2="50%"
-                      y1="0"
-                      y2="100%"
-                    >
-                    </line>
-                    <circle
-                      cx="50%"
-                      cy="50%"
-                      r="90"
-                    >
-                    </circle>
-                    <rect
-                      height="50%"
-                      width="16%"
-                      x="2"
-                      y="25%"
-                    >
-                    </rect>
-                    <line
-                      stroke-dasharray="4 8"
-                      x1="90%"
-                      x2="90%"
-                      y1="0"
-                      y2="100%"
-                    >
-                    </line>
-                  </svg>
+
+        <!-- Right Column: Tilted Cream Sticky Note -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div
+            id="ink-anchor-about"
+            class="relative lined-sticky w-full max-w-[300px] p-6 pt-8 rounded-[3px] border border-[#EBDAA0] shadow-[0_20px_38px_-18px_rgba(18,22,33,0.22),0_4px_10px_-4px_rgba(146,113,58,0.14)] -rotate-2 hover:rotate-0 transition-transform duration-500"
+          >
+            <!-- Soft yellow push-pin -->
+            <div
+              class="absolute -top-2.5 right-6 w-5 h-5 rounded-full bg-stickyPin border border-[#D49F28] shadow-md flex items-center justify-center"
+              aria-hidden="true"
+            >
+              <div class="w-1.5 h-1.5 rounded-full bg-white/70 -translate-x-0.5 -translate-y-0.5"></div>
+            </div>
+
+            <h3 class="font-script text-[1.65rem] text-ink font-semibold mb-3.5 leading-none">
+              right now...
+            </h3>
+
+            <ul class="space-y-3 text-[13px] text-ink/88 leading-snug">
+              <li class="flex items-start gap-2.5">
+                <input type="checkbox" class="sticky-check" checked aria-label="Shipping self-hosted GST Invoice Inbox" />
+                <span>Shipping self-hosted GST Invoice Inbox</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <input type="checkbox" class="sticky-check" checked aria-label="Tuning real-time voice RAG and speech analytics" />
+                <span>Tuning real-time voice RAG &amp; speech analytics</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <input type="checkbox" class="sticky-check" checked aria-label="Maintaining 13+ open-source repos on GitHub" />
+                <span>Maintaining 13+ open-source repos on GitHub</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <input type="checkbox" class="sticky-check" aria-label="Open for AI / ML and SWE internships" />
+                <span class="font-medium text-cobalt">Open for AI / ML &amp; SWE internships</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 3 — JOURNEY & HACKATHONS (EDITORIAL TIMELINE)        -->
+    <!-- ============================================================ -->
+    <section id="journey" class="relative z-20 max-w-5xl mx-auto px-5 sm:px-8 py-24 sm:py-32">
+      <div class="mb-12">
+        <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-3">&mdash; JOURNEY</p>
+        <h2 class="font-serif italic text-[2.65rem] sm:text-[3.4rem] text-ink leading-none">Where I've been so far.</h2>
+      </div>
+
+      <div id="ink-anchor-journey-rail" class="relative border-t border-hairline divide-y divide-hairline">
+        <!-- Row 1 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 py-7 items-baseline">
+          <div class="md:col-span-2 font-serif italic text-2xl sm:text-[1.75rem] text-slateMuted">2026</div>
+          <div class="md:col-span-4">
+            <h3 class="text-[15px] font-semibold text-ink">AI &amp; Software Engineering Intern</h3>
+            <p class="text-[11px] font-mono text-slateMuted mt-0.5">The Entrepreneurship Network (TEN)</p>
+          </div>
+          <p class="md:col-span-6 text-[13px] text-ink/70 leading-relaxed">
+            Building production web workflows and AI-assisted automation prototypes.
+          </p>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 py-7 items-baseline">
+          <div class="md:col-span-2 font-serif italic text-2xl sm:text-[1.75rem] text-slateMuted">2025&ndash;26</div>
+          <div class="md:col-span-4">
+            <h3 class="text-[15px] font-semibold text-ink">Independent Open-Source Builder</h3>
+            <p class="text-[11px] font-mono text-slateMuted mt-0.5">GitHub (Ujjwal-006)</p>
+          </div>
+          <p class="md:col-span-6 text-[13px] text-ink/70 leading-relaxed">
+            Shipped 13 public repositories spanning Gemini productivity copilots, YOLOv8 object detection, transport ticketing, and document utilities.
+          </p>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 py-7 items-baseline">
+          <div class="md:col-span-2 font-serif italic text-2xl sm:text-[1.75rem] text-slateMuted">2025&ndash;26</div>
+          <div class="md:col-span-4">
+            <h3 class="text-[15px] font-semibold text-ink">Hackathons &amp; Certifications</h3>
+            <p class="text-[11px] font-mono text-slateMuted mt-0.5">NASA Space Apps &middot; Adobe Univ. &middot; Google Vibe to Ship</p>
+          </div>
+          <p class="md:col-span-6 text-[13px] text-ink/70 leading-relaxed">
+            Ranked #155 / 460 teams at Google Hackathon. Certified in ISRO Machine Learning (Geo Data) and Oracle Agentic AI.
+          </p>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 py-7 items-baseline">
+          <div class="md:col-span-2 font-serif italic text-2xl sm:text-[1.75rem] text-cobalt">Present</div>
+          <div class="md:col-span-4">
+            <h3 class="text-[15px] font-semibold text-ink">B.Tech in CSE (AI &amp; ML)</h3>
+            <p class="text-[11px] font-mono text-slateMuted mt-0.5">Sandip University, Nashik &middot; CGPA 8.0</p>
+          </div>
+          <p class="md:col-span-6 text-[13px] text-ink/70 leading-relaxed">
+            Core focus in machine learning, data structures &amp; algorithms, classical AI search, and neural networks built from scratch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 4 — HOW I WORK (4-STEP PROCESS)                      -->
+    <!-- ============================================================ -->
+    <section id="process" class="relative z-20 max-w-5xl mx-auto px-5 sm:px-8 py-24 sm:py-32">
+      <div class="mb-16">
+        <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-3">&mdash; HOW I WORK</p>
+        <h2 class="font-serif italic text-[2.65rem] sm:text-[3.4rem] text-ink leading-none">Frame, sketch, build, ship.</h2>
+      </div>
+
+      <div class="relative grid grid-cols-2 lg:grid-cols-4 gap-y-12 gap-x-8">
+        <!-- Step 1 -->
+        <div class="flex flex-col items-start">
+          <div class="process-badge ink-process-anchor mb-5">
+            <span class="font-serif italic text-xl text-ink">1</span>
+          </div>
+          <h3 class="font-serif text-[1.6rem] text-ink leading-tight mb-1.5">Frame</h3>
+          <p class="text-[12.5px] text-ink/70 leading-relaxed max-w-[200px]">
+            Isolate the real bottleneck, data schema, and latency constraints before writing code.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex flex-col items-start">
+          <div class="process-badge ink-process-anchor mb-5">
+            <span class="font-serif italic text-xl text-ink">2</span>
+          </div>
+          <h3 class="font-serif text-[1.6rem] text-ink leading-tight mb-1.5">Sketch</h3>
+          <p class="text-[12.5px] text-ink/70 leading-relaxed max-w-[200px]">
+            Map pipelines, system flows, and UI states cleanly on paper first.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex flex-col items-start">
+          <div class="process-badge ink-process-anchor mb-5">
+            <span class="font-serif italic text-xl text-ink">3</span>
+          </div>
+          <h3 class="font-serif text-[1.6rem] text-ink leading-tight mb-1.5">Build</h3>
+          <p class="text-[12.5px] text-ink/70 leading-relaxed max-w-[200px]">
+            Prototype end-to-end fast&mdash;combining backend APIs, AI models, and tactile interfaces.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="flex flex-col items-start">
+          <div class="process-badge ink-process-anchor mb-5">
+            <span class="font-serif italic text-xl text-ink">4</span>
+          </div>
+          <h3 class="font-serif text-[1.6rem] text-ink leading-tight mb-1.5">Ship</h3>
+          <p class="text-[12.5px] text-ink/70 leading-relaxed max-w-[200px]">
+            Test edge cases, measure real-world speed, deploy live, and iterate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 5 — SELECTED WORK (MARQUEE) + LIVE ALL-REPOS INDEX   -->
+    <!-- ============================================================ -->
+    <section id="work" class="relative z-20 py-24 sm:py-32">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-3">&mdash; SELECTED WORK</p>
+          <h2 class="font-serif italic text-[2.65rem] sm:text-[3.4rem] text-ink leading-none">Things I've built.</h2>
+        </div>
+        <div class="flex items-center gap-2 text-[11px] font-mono text-slateMuted">
+          <span class="hidden sm:inline">hover or drag &middot; click for case study</span>
+          <button id="marquee-prev" type="button" aria-label="Scroll left" class="w-7 h-7 rounded-full border border-hairline bg-white hover:border-cobalt hover:text-cobalt flex items-center justify-center transition-colors">&larr;</button>
+          <button id="marquee-next" type="button" aria-label="Scroll right" class="w-7 h-7 rounded-full border border-hairline bg-white hover:border-cobalt hover:text-cobalt flex items-center justify-center transition-colors">&rarr;</button>
+        </div>
+      </div>
+
+      <!-- Horizontal Tilted Graph-Paper Marquee -->
+      <div id="work-marquee" class="relative w-full overflow-x-auto no-scrollbar snap-x snap-mandatory cursor-grab active:cursor-grabbing py-10 px-5 sm:px-10" style="-webkit-overflow-scrolling: touch;">
+        <div id="work-marquee-track" class="flex gap-8 w-max items-stretch pr-12">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Live All-Repos Editorial Ledger -->
+      <div id="repos" class="max-w-5xl mx-auto px-5 sm:px-8 mt-20">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-hairline">
+          <div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-2">&mdash; REPOSITORY LEDGER</p>
+            <h3 class="font-serif italic text-3xl sm:text-4xl text-ink">
+              All Repositories <span class="font-mono not-italic text-xs sm:text-sm text-slateMuted ml-1">github.com/Ujjwal-006</span>
+            </h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="repo-sync-status" class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slateMuted px-2.5 py-1 rounded-full border border-hairline bg-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+              Syncing GitHub...
+            </span>
+            <button id="repo-refresh-btn" type="button" class="text-[11px] font-mono px-2.5 py-1 rounded-full border border-hairline bg-white hover:border-cobalt hover:text-cobalt transition-colors">
+              &#8635; Refresh
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-4">
+          <div class="flex flex-wrap gap-2" id="repo-filter-pills">
+            <button type="button" data-filter="All" class="repo-filter active px-3.5 py-1 rounded-full text-[11px] font-mono border border-ink bg-ink text-paper transition-colors">All</button>
+            <button type="button" data-filter="Python" class="repo-filter px-3.5 py-1 rounded-full text-[11px] font-mono border border-hairline bg-white text-ink/75 hover:border-cobalt transition-colors">Python</button>
+            <button type="button" data-filter="TypeScript" class="repo-filter px-3.5 py-1 rounded-full text-[11px] font-mono border border-hairline bg-white text-ink/75 hover:border-cobalt transition-colors">TypeScript</button>
+            <button type="button" data-filter="HTML/Web" class="repo-filter px-3.5 py-1 rounded-full text-[11px] font-mono border border-hairline bg-white text-ink/75 hover:border-cobalt transition-colors">HTML/Web</button>
+          </div>
+          <input
+            id="repo-search-input"
+            type="text"
+            placeholder="Search repositories..."
+            aria-label="Search repositories"
+            class="w-full sm:w-56 px-3.5 py-1 rounded-full border border-hairline bg-white text-[11px] font-mono text-ink placeholder:text-slateMuted/70 focus:outline-none focus:border-cobalt"
+          />
+        </div>
+
+        <div id="repo-ledger-list" class="relative pl-6 sm:pl-7 border-t border-hairline divide-y divide-hairline">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 6 — TOOLS (HANGING TAGS ON THE CONTINUOUS INK LINE)  -->
+    <!-- ============================================================ -->
+    <section id="tools" class="relative z-20 py-28 sm:py-36 overflow-hidden">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 mb-14 text-center">
+        <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-3">&mdash; IN MY BAG</p>
+        <h2 class="font-serif italic text-[2.65rem] sm:text-[3.4rem] text-ink leading-none">The tools I build with.</h2>
+      </div>
+
+      <div id="ink-anchor-tools-wire" class="relative max-w-5xl mx-auto px-5 sm:px-8 pt-6 pb-8">
+        <!-- Subtle baseline string(s) behind every row of tags (populated dynamically) -->
+        <div id="tools-bg-wires" class="absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-y-10 gap-x-3.5 justify-items-center relative z-10">
+          <!-- 8 Compact White Rounded Tags Hanging From the Ink Line -->
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#EFF6FF] text-[#1E3A8A] font-mono font-bold text-xs flex items-center justify-center">Py</div>
+            <p class="text-[11.5px] font-semibold text-ink">Python</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">core</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#DBEAFE] text-[#1D4ED8] font-mono font-bold text-xs flex items-center justify-center">TS</div>
+            <p class="text-[11.5px] font-semibold text-ink">TypeScript</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">web</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#ECFDF5] text-[#047857] font-mono font-bold text-xs flex items-center justify-center">FA</div>
+            <p class="text-[11.5px] font-semibold text-ink">FastAPI</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">apis</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#F1F5F9] text-[#0F172A] font-mono font-bold text-xs flex items-center justify-center">N</div>
+            <p class="text-[11.5px] font-semibold text-ink">Next.js</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">apps</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#FEF3C7] text-[#B45309] font-mono font-bold text-xs flex items-center justify-center">CV</div>
+            <p class="text-[11.5px] font-semibold text-ink">YOLOv8</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">vision</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#EDE9FE] text-[#6D28D9] font-mono font-bold text-xs flex items-center justify-center">AI</div>
+            <p class="text-[11.5px] font-semibold text-ink">Gemini / RAG</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">agents</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#FEE2E2] text-[#991B1B] font-mono font-bold text-xs flex items-center justify-center">DB</div>
+            <p class="text-[11.5px] font-semibold text-ink">Django / SQL</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">data</p>
+          </div>
+
+          <div class="hanging-tag relative mt-3.5 w-full max-w-[108px] bg-white rounded-xl border border-hairline shadow-[0_12px_24px_-14px_rgba(18,22,33,0.22)] pt-5 pb-4 px-2 text-center select-none">
+            <span class="absolute top-2 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-paper border border-ink/35"></span>
+            <div class="w-8 h-8 mx-auto mb-2 rounded-lg bg-[#E0F2FE] text-[#0369A1] font-mono font-bold text-xs flex items-center justify-center">TW</div>
+            <p class="text-[11.5px] font-semibold text-ink">Tailwind</p>
+            <p class="font-mono text-[9px] text-slateMuted uppercase tracking-wide mt-0.5">craft</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center font-serif italic text-sm sm:text-base text-slateMuted mt-5 px-5">
+        Hover a tag. They're hanging on the same ink line you've been scrolling along.
+      </p>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 7 — CONTACT & CRIMSON WAX SEAL                       -->
+    <!-- ============================================================ -->
+    <section id="contact" class="relative z-20 max-w-5xl mx-auto px-5 sm:px-8 pt-28 pb-20 text-center">
+      <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-slateMuted mb-4">&mdash; CONTACT</p>
+      <h2 class="font-serif italic text-5xl sm:text-[4.25rem] text-ink leading-[1.06] max-w-3xl mx-auto">
+        Let's make something people want to use.
+      </h2>
+
+      <div class="mt-10 flex flex-col items-center gap-5">
+        <button
+          id="contact-open-btn"
+          type="button"
+          class="px-7 py-3 rounded-full bg-ink text-paper text-xs sm:text-[13px] font-semibold tracking-wide hover:bg-cobalt transition-all hover:-translate-y-0.5 shadow-lg shadow-ink/10"
+        >
+          Say hi to Ujjwal &rarr;
+        </button>
+
+        <div class="flex flex-wrap items-center justify-center gap-5 text-[12px] text-slateMuted font-medium">
+          <a href="https://github.com/Ujjwal-006" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">GitHub</a>
+          <a href="https://www.linkedin.com/in/ujjwal-turkar-a917aa34a" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">LinkedIn</a>
+          <a href="mailto:ujjwalturkar2006@gmail.com" class="hover:text-ink transition-colors">ujjwalturkar2006@gmail.com</a>
+          <a href="/static/Ujjwal_Turkar_Resume.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-cobalt transition-colors inline-flex items-center gap-0.5">Resume <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+
+      <!-- Embossed Crimson Wax Seal (Lower-right near the pen's final resting position) -->
+      <div class="mt-14 sm:mt-4 flex justify-center sm:justify-end sm:pr-12">
+        <div id="ink-anchor-seal" class="wax-seal select-none" aria-label="Embossed crimson wax seal UT">
+          <div class="wax-seal-inner">
+            <span class="font-serif italic text-3xl text-[#FEE2E2]/90 tracking-wider leading-none drop-shadow">UT</span>
+            <span class="font-mono text-[8px] uppercase tracking-[0.22em] text-[#FECACA]/75 mt-1">2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer Bar -->
+    <footer class="relative z-20 border-t border-hairline py-6 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] font-mono text-slateMuted">
+        <p>&copy; 2026 Ujjwal Turkar &middot; Drawn in real time with ink &amp; Three.js</p>
+        <a href="#hero" class="hover:text-ink transition-colors">Back to top &uarr;</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- SLIDE-OVER CASE STUDY DRAWER                                 -->
+  <!-- ============================================================ -->
+  <div id="case-drawer-backdrop" class="fixed inset-0 z-[70] bg-ink/30 backdrop-blur-[2px] hidden opacity-0">
+    <aside
+      id="case-drawer-panel"
+      class="absolute right-0 top-0 bottom-0 w-full max-w-lg bg-paper border-l border-hairline shadow-2xl translate-x-full flex flex-col"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <div class="px-6 py-4 border-b border-hairline flex items-center justify-between">
+        <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-slateMuted">Notebook Case Study</span>
+        <button id="case-drawer-close" type="button" class="w-8 h-8 rounded-full border border-hairline hover:border-cobalt hover:text-cobalt flex items-center justify-center transition-colors" aria-label="Close case study drawer">&times;</button>
+      </div>
+      <div id="case-drawer-body" class="flex-1 overflow-y-auto px-6 sm:px-8 py-7 space-y-6"></div>
+      <div id="case-drawer-footer" class="px-6 sm:px-8 py-5 border-t border-hairline bg-paper flex flex-wrap gap-3"></div>
+    </aside>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- CONTACT MODAL                                                -->
+  <!-- ============================================================ -->
+  <div id="contact-modal-backdrop" class="fixed inset-0 z-[70] bg-ink/30 backdrop-blur-[2px] hidden opacity-0 items-center justify-center p-4">
+    <div class="w-full max-w-md bg-paper border border-hairline rounded-2xl shadow-2xl p-6 sm:p-7 relative" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <button id="contact-modal-close" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full border border-hairline hover:border-cobalt flex items-center justify-center" aria-label="Close contact modal">&times;</button>
+      <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-slateMuted mb-1">&mdash; Write a note</p>
+      <h3 id="contact-modal-title" class="font-serif italic text-3xl text-ink mb-4">Say hi to Ujjwal.</h3>
+      <form id="contact-form" class="space-y-4">
+        <div>
+          <label for="contact-name" class="block text-[11px] font-mono text-slateMuted mb-1">Your name</label>
+          <input id="contact-name" type="text" required placeholder="Alex" class="w-full px-3.5 py-2 rounded-lg border border-hairline bg-white text-sm text-ink focus:outline-none focus:border-cobalt" />
+        </div>
+        <div>
+          <label for="contact-email" class="block text-[11px] font-mono text-slateMuted mb-1">Email</label>
+          <input id="contact-email" type="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2 rounded-lg border border-hairline bg-white text-sm text-ink focus:outline-none focus:border-cobalt" />
+        </div>
+        <div>
+          <label for="contact-message" class="block text-[11px] font-mono text-slateMuted mb-1">Message</label>
+          <textarea id="contact-message" rows="3" required placeholder="Let's talk about an AI / SWE internship..." class="w-full px-3.5 py-2 rounded-lg border border-hairline bg-white text-sm text-ink focus:outline-none focus:border-cobalt resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-full bg-ink text-paper text-xs font-semibold hover:bg-cobalt transition-colors">
+          Open Draft in Email App &rarr;
+        </button>
+      </form>
+      <p id="contact-toast" class="hidden mt-3 text-[11px] font-mono text-cobalt text-center">Opening your email app with the drafted note.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- APPLICATION LOGIC                                            -->
+  <!-- ============================================================ -->
+  <script>
+    (function () {
+      'use strict';
+
+      const REDUCED_MOTION = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const IS_MOBILE = () => window.innerWidth < 768;
+      const CONTACT_EMAIL = 'ujjwalturkar2006@gmail.com';
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function safeUrl(url) {
+        if (!url || typeof url !== 'string') return '';
+        const trimmed = url.trim();
+        if (/^https?:\/\//i.test(trimmed)) return trimmed;
+        return '';
+      }
+
+      /* ----------------------------------------------------------
+         1. FEATURED PROJECTS (Tilted Graph-Paper Notebook Cards)
+      ---------------------------------------------------------- */
+      const FEATURED_PROJECTS = [
+        {
+          id: 'taskpilot',
+          title: 'TaskPilot',
+          tilt: -3.2,
+          tabBg: '#DBEAFE',
+          tabInk: '#1E3A8A',
+          tags: ['TypeScript', 'Gemini', 'Google AI Studio'],
+          summary: 'Intelligent productivity co-pilot that parses broad goals, extracts tasks from study documents, and schedules deep-work blocks into your calendar.',
+          highlights: [
+            'Parses broad goals into prioritized, time-boxed steps via Gemini.',
+            'Extracts structured tasks directly from study documents.',
+            'Schedules deep-work blocks onto calendar slots automatically.'
+          ],
+          repo: 'https://github.com/Ujjwal-006/Taskpilot',
+          live: '',
+          preview: 'taskpilot',
+        },
+        {
+          id: 'iris',
+          title: 'IRIS-',
+          tilt: 2.6,
+          tabBg: '#FEE2E2',
+          tabInk: '#991B1B',
+          tags: ['Python', 'YOLOv8', 'OpenCV', 'Flask-SocketIO', 'MySQL'],
+          summary: 'Real-time object detection platform streaming live annotated webcam/RTSP frames and bounding boxes over WebSockets with in-memory fallback.',
+          highlights: [
+            'Real-time YOLOv8 inference over webcam or RTSP video streams.',
+            'Streams annotated frames & bounding boxes via Flask-SocketIO.',
+            'MySQL persistence with automatic in-memory fallback.'
+          ],
+          repo: 'https://github.com/Ujjwal-006/IRIS-',
+          live: '',
+          preview: 'iris',
+        },
+        {
+          id: 'agentcopilot',
+          title: 'AgentCopilot',
+          tilt: -2.4,
+          tabBg: '#FEF3C7',
+          tabInk: '#92400E',
+          tags: ['TypeScript', 'Node.js', 'Socket.IO', 'Prisma', 'Gemini'],
+          summary: 'Real-time BFSI voice analytics and agent-assist platform featuring live transcription, >3s dead-air detection, RAG surfacing, and compliance checks.',
+          highlights: [
+            'Streams live calls through Gnani ASR/TTS and Gemini RAG for Hinglish-friendly agent prompts.',
+            'Enforces a 5-rule statutory compliance state machine with timestamped evidence.',
+            'Automates post-call QA scoring, talk-to-listen analytics, and CRM prefill (~5,700 LOC, 15 E2E tests).'
+          ],
+          repo: 'https://github.com/Ujjwal-006',
+          live: '',
+          preview: 'agentcopilot',
+        },
+        {
+          id: 'niriksh-ai',
+          title: 'Niriksh AI',
+          tilt: 2.1,
+          tabBg: '#E0F2FE',
+          tabInk: '#075985',
+          tags: ['Voice AI', 'RAG', 'Gnani'],
+          summary: 'Real-time customer support intelligence platform streaming live multilingual voice with policy-grounded AI replies and automated QA audits.',
+          highlights: [
+            'Streams live multilingual voice with one-click policy-grounded reply playback.',
+            'Enforces mid-call compliance guardrails in real time.',
+            'Runs automated post-call QA radar scoring and audit summaries.'
+          ],
+          repo: 'https://github.com/Ujjwal-006',
+          live: '',
+          preview: 'niriksh',
+        },
+        {
+          id: 'gst-inbox',
+          title: 'GST Invoice Inbox',
+          tilt: -2.7,
+          tabBg: '#DCFCE7',
+          tabInk: '#166534',
+          tags: ['FastAPI', 'SQLite', 'OCR', 'LLM'],
+          summary: 'Self-hosted multi-client invoice inbox combining OCR, schema-validated LLM extraction, deterministic GST validation rules, and CSV/Tally XML exports.',
+          highlights: [
+            'Multi-client invoice queue built for accounting teams on SQLite.',
+            'Schema-validated LLM extraction paired with deterministic GST rules.',
+            'Side-by-side review UI with CSV and Tally XML exports.'
+          ],
+          repo: 'https://github.com/Ujjwal-006',
+          live: '',
+          preview: 'gst',
+        },
+        {
+          id: 'ai-bus',
+          title: 'Ai-Bus-app (Trajet)',
+          tilt: 2.8,
+          tabBg: '#E0E7FF',
+          tabInk: '#3730A3',
+          tags: ['Django', 'Python', 'HTML', 'Tailwind CSS'],
+          summary: 'Smart state-transport bus ticketing platform with user authentication, live seat selection, wallet, alerts, and end-to-end booking workflows.',
+          highlights: [
+            'Django authentication, route scheduling, and booking models.',
+            'Live seat selection matrix integrated with commuter wallet.',
+            'Responsive Tailwind CSS booking experience.'
+          ],
+          repo: 'https://github.com/Ujjwal-006/Ai-Bus-app',
+          live: '',
+          preview: 'bus',
+        },
+        {
+          id: 'docuflow',
+          title: 'Docuflow',
+          tilt: -2.2,
+          tabBg: '#FFEDD5',
+          tabInk: '#9A3412',
+          tags: ['Python', 'FastAPI', 'FFmpeg', 'Docker'],
+          summary: 'Document conversion API turning images and video links into clean PDF documents with async jobs and automated cleanup.',
+          highlights: [
+            'FastAPI backend combining FFmpeg, yt-dlp, and Fast Whisper pipelines.',
+            'Async background job processing with APScheduler TTL cleanup.',
+            'Containerized with Docker and verified with pytest.'
+          ],
+          repo: 'https://github.com/Ujjwal-006/Docuflow',
+          live: '',
+          preview: 'docuflow',
+        },
+        {
+          id: 'potfolio',
+          title: 'Football HUD Portfolio',
+          tilt: 2.3,
+          tabBg: '#CCFBF1',
+          tabInk: '#115E59',
+          tags: ['HTML', 'JS', 'RAG', 'Charts'],
+          summary: 'Broadcast-inspired developer portfolio featuring interactive repository skill radar charts and an integrated RAG assistant.',
+          highlights: [
+            'Broadcast matchday HUD aesthetics.',
+            'Interactive skill radar mapped to live GitHub repositories.',
+            'Previous portfolio edition deployed live on Vercel.'
+          ],
+          repo: 'https://github.com/Ujjwal-006/potfolio',
+          live: 'https://potfolio-ujjwal-a34d.vercel.app',
+          preview: 'hud',
+        },
+        {
+          id: 'neural-ops',
+          title: 'Neural Ops From Scratch',
+          tilt: -2.4,
+          tabBg: '#F3E8FF',
+          tabInk: '#6B21A8',
+          tags: ['Python', 'NumPy'],
+          summary: 'First-principles implementations of a single-layer perceptron, binary logistic regression, and a 784-128-10 MNIST neural network without ML frameworks.',
+          highlights: [
+            'Pure vectorized NumPy math — zero ML frameworks.',
+            'Hand-derived forward pass & backpropagation.',
+            'Covers perceptron, logistic regression, and MNIST.'
+          ],
+          repo: 'https://github.com/Ujjwal-006',
+          live: '',
+          preview: 'neural',
+        },
+        {
+          id: 'nagpur-food',
+          title: 'Nagpur Street-Food',
+          tilt: 2.0,
+          tabBg: '#FCE7F3',
+          tabInk: '#9D174D',
+          tags: ['Web App', 'Maps'],
+          summary: 'Interactive map-based street-food guide built for Nagpur’s top local spots.',
+          highlights: [
+            'Curated map pins for local Nagpur street food.',
+            'Mobile-first exploration interface.',
+            'Deployed live on Embarko.'
+          ],
+          repo: 'https://github.com/Ujjwal-006',
+          live: 'https://ujjwal-nagpur-street-food.embarko.app/',
+          preview: 'food',
+        },
+      ];
+
+      const FALLBACK_REPOS = [
+        { name: 'Taskpilot', description: 'Intelligent productivity co-pilot powered by Gemini & Google AI Studio for goal parsing and deep-work scheduling.', language: 'TypeScript', stargazers_count: 0, html_url: 'https://github.com/Ujjwal-006/Taskpilot', homepage: '', updated_at: '2026-12-01T00:00:00Z' },
+        { name: 'IRIS-', description: 'Real-time YOLOv8 object detection platform streaming annotated webcam/RTSP frames over Flask-SocketIO.', language: 'Python', stargazers_count: 0, html_url: 'https://github.com/Ujjwal-006/IRIS-', homepage: '', updated_at: '2026-11-20T00:00:00Z' },
+        { name: 'Ai-Bus-app', description: 'Trajet — Smart state-transport bus ticketing platform built with Django, live seat selection, and Tailwind CSS.', language: 'Python', stargazers_count: 0, html_url: 'https://github.com/Ujjwal-006/Ai-Bus-app', homepage: '', updated_at: '2026-11-10T00:00:00Z' },
+        { name: 'Docuflow', description: 'FastAPI document conversion API turning images and video links into clean PDF documents with FFmpeg, yt-dlp, and Docker.', language: 'Python', stargazers_count: 0, html_url: 'https://github.com/Ujjwal-006/Docuflow', homepage: '', updated_at: '2026-10-28T00:00:00Z' },
+        { name: 'potfolio', description: 'Developer portfolio with interactive skill radar charts and an integrated RAG assistant.', language: 'HTML', stargazers_count: 0, html_url: 'https://github.com/Ujjwal-006/potfolio', homepage: 'https://potfolio-ujjwal-a34d.vercel.app', updated_at: '2026-10-15T00:00:00Z' },
+      ];
+
+      function renderMiniPreview(type) {
+        switch (type) {
+          case 'taskpilot':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#0F172A"/><rect x="16" y="16" width="120" height="10" rx="3" fill="#3B82F6"/><rect x="16" y="38" width="132" height="14" rx="4" fill="#1E293B"/><circle cx="26" cy="45" r="3" fill="#60A5FA"/><rect x="16" y="58" width="114" height="14" rx="4" fill="#1E293B"/><rect x="16" y="78" width="126" height="14" rx="4" fill="#1E293B"/><rect x="160" y="20" width="64" height="80" rx="6" fill="#1E293B"/><rect x="168" y="32" width="48" height="22" rx="4" fill="#F59E0B" opacity="0.85"/><rect x="168" y="62" width="48" height="28" rx="4" fill="#2563EB" opacity="0.9"/></svg>`;
+          case 'iris':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#111827"/><rect x="34" y="26" width="76" height="66" fill="none" stroke="#4ADE80" stroke-width="2" stroke-dasharray="5 3"/><rect x="34" y="17" width="46" height="10" rx="2" fill="#4ADE80"/><text x="38" y="25" font-size="6.5" font-family="monospace" fill="#111827" font-weight="bold">person 96%</text><rect x="132" y="38" width="72" height="50" fill="none" stroke="#60A5FA" stroke-width="2"/><rect x="132" y="29" width="42" height="10" rx="2" fill="#60A5FA"/><text x="136" y="37" font-size="6.5" font-family="monospace" fill="#111827" font-weight="bold">object 91%</text><circle cx="20" cy="20" r="3.5" fill="#EF4444"/></svg>`;
+          case 'agentcopilot':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#FEF9E7"/><path d="M22 60 Q34 28 46 60 T70 60 T94 60 T118 60 T142 60" fill="none" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round"/><line x1="146" y1="60" x2="174" y2="60" stroke="#D97706" stroke-width="2.5" stroke-dasharray="4 3"/><rect x="180" y="24" width="44" height="72" rx="6" fill="#FFFFFF" stroke="#E8D8A6"/><rect x="188" y="36" width="28" height="6" rx="2" fill="#1E3A8A"/><rect x="188" y="48" width="28" height="4" rx="2" fill="#CBD5E1"/><rect x="188" y="58" width="22" height="4" rx="2" fill="#CBD5E1"/></svg>`;
+          case 'niriksh':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#0C4A6E"/><circle cx="120" cy="60" r="40" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/><circle cx="120" cy="60" r="24" fill="none" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.5"/><circle cx="120" cy="60" r="7" fill="#38BDF8"/><line x1="120" y1="60" x2="152" y2="38" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"/><rect x="20" y="22" width="44" height="10" rx="5" fill="#0EA5E9" opacity="0.8"/><rect x="176" y="88" width="44" height="10" rx="5" fill="#22C55E" opacity="0.85"/></svg>`;
+          case 'gst':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#FDE68A"/><rect x="20" y="18" width="90" height="84" rx="6" fill="#FFFFFF"/><rect x="30" y="30" width="52" height="9" rx="2" fill="#121621"/><line x1="30" y1="50" x2="96" y2="50" stroke="#E2E8F0" stroke-width="2.5"/><line x1="30" y1="62" x2="86" y2="62" stroke="#E2E8F0" stroke-width="2.5"/><rect x="30" y="76" width="66" height="14" rx="3" fill="#DCFCE7"/><rect x="126" y="18" width="94" height="84" rx="6" fill="#121621"/><text x="140" y="50" font-size="18" font-family="Georgia,serif" font-weight="bold" fill="#FEF9E7">&#8377;4,850</text><rect x="140" y="66" width="62" height="10" rx="5" fill="#2563EB"/></svg>`;
+          case 'bus':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#EEF2FF"/><g transform="translate(34,26)"><rect width="18" height="18" rx="4" fill="#1E3A8A"/><rect x="24" width="18" height="18" rx="4" fill="#CBD5E1"/><rect x="48" width="18" height="18" rx="4" fill="#2563EB"/><rect y="24" width="18" height="18" rx="4" fill="#CBD5E1"/><rect x="24" y="24" width="18" height="18" rx="4" fill="#1E3A8A"/><rect x="48" y="24" width="18" height="18" rx="4" fill="#CBD5E1"/><rect y="48" width="18" height="18" rx="4" fill="#1E3A8A"/><rect x="24" y="48" width="18" height="18" rx="4" fill="#1E3A8A"/><rect x="48" y="48" width="18" height="18" rx="4" fill="#CBD5E1"/></g><rect x="126" y="28" width="84" height="64" rx="7" fill="#FFFFFF" stroke="#C7D2FE"/><path d="M138 68 L164 46 L196 46" fill="none" stroke="#1E3A8A" stroke-width="2" stroke-dasharray="4 3"/><circle cx="138" cy="68" r="4" fill="#1E3A8A"/><circle cx="196" cy="46" r="4" fill="#F59E0B"/></svg>`;
+          case 'docuflow':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#FFF7ED"/><rect x="26" y="26" width="56" height="68" rx="6" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5"/><circle cx="44" cy="44" r="6" fill="#F59E0B"/><path d="M32 80 L48 60 L60 72 L76 54 L76 86 L32 86 Z" fill="#1E3A8A" opacity="0.25"/><path d="M94 60 L144 60" stroke="#9A3412" stroke-width="2.2" stroke-linecap="round"/><path d="M136 52 L146 60 L136 68" fill="none" stroke="#9A3412" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="158" y="24" width="56" height="72" rx="6" fill="#991B1B"/><text x="186" y="65" text-anchor="middle" font-size="13" font-family="monospace" font-weight="bold" fill="#FFFFFF">PDF</text></svg>`;
+          case 'hud':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#0F172A"/><polygon points="120,20 160,46 146,88 94,88 80,46" fill="none" stroke="#334155" stroke-width="1.2"/><polygon points="120,30 150,50 138,80 100,74 96,48" fill="rgba(59,130,246,0.35)" stroke="#60A5FA" stroke-width="2"/><circle cx="120" cy="30" r="3" fill="#60A5FA"/><circle cx="150" cy="50" r="3" fill="#60A5FA"/><circle cx="138" cy="80" r="3" fill="#60A5FA"/></svg>`;
+          case 'neural':
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#FAF5FF"/><g stroke="#6B21A8" stroke-opacity="0.3" stroke-width="1.3"><line x1="56" y1="30" x2="120" y2="26"/><line x1="56" y1="30" x2="120" y2="60"/><line x1="56" y1="30" x2="120" y2="94"/><line x1="56" y1="60" x2="120" y2="26"/><line x1="56" y1="60" x2="120" y2="60"/><line x1="56" y1="60" x2="120" y2="94"/><line x1="56" y1="90" x2="120" y2="26"/><line x1="56" y1="90" x2="120" y2="60"/><line x1="56" y1="90" x2="120" y2="94"/><line x1="120" y1="26" x2="184" y2="44"/><line x1="120" y1="60" x2="184" y2="44"/><line x1="120" y1="94" x2="184" y2="76"/><line x1="120" y1="60" x2="184" y2="76"/></g><g fill="#6B21A8"><circle cx="56" cy="30" r="6"/><circle cx="56" cy="60" r="6"/><circle cx="56" cy="90" r="6"/><circle cx="120" cy="26" r="6" fill="#1E3A8A"/><circle cx="120" cy="60" r="6" fill="#1E3A8A"/><circle cx="120" cy="94" r="6" fill="#1E3A8A"/><circle cx="184" cy="44" r="6" fill="#991B1B"/><circle cx="184" cy="76" r="6" fill="#991B1B"/></g></svg>`;
+          default:
+            return `<svg viewBox="0 0 240 120" class="w-full h-full"><rect width="240" height="120" fill="#FEF9E7"/><path d="M18 78 Q74 44 128 66 T222 42" fill="none" stroke="#E5D39F" stroke-width="6"/><path d="M68 18 L106 104" fill="none" stroke="#E5D39F" stroke-width="4"/><circle cx="96" cy="60" r="8" fill="#991B1B"/><circle cx="146" cy="48" r="6" fill="#1E3A8A"/><circle cx="176" cy="72" r="6" fill="#16A34A"/></svg>`;
+        }
+      }
+
+      const marqueeTrack = document.getElementById('work-marquee-track');
+      FEATURED_PROJECTS.forEach((p) => {
+        const card = document.createElement('article');
+        card.className = 'project-card relative graph-paper w-[258px] sm:w-[320px] rounded-xl border border-hairline shadow-[0_16px_32px_-18px_rgba(18,22,33,0.22)] p-4 pt-6 flex flex-col cursor-pointer shrink-0 snap-center';
+        card.style.transform = `rotate(${p.tilt}deg)`;
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `Open case study for ${p.title}`);
+        card.innerHTML = `
+          <div class="card-tab" style="background:${escapeHtml(p.tabBg)};color:${escapeHtml(p.tabInk)};">${escapeHtml(p.tags[0])}</div>
+          <div class="w-full h-32 rounded-lg overflow-hidden mb-3.5 border border-black/5">
+            ${renderMiniPreview(p.preview)}
+          </div>
+          <h3 class="font-serif text-[1.45rem] text-ink leading-tight mb-1">${escapeHtml(p.title)}</h3>
+          <p class="text-[11.5px] text-ink/70 leading-relaxed mb-3 flex-1">${escapeHtml(p.summary)}</p>
+          <div class="flex flex-wrap gap-1 mt-auto pt-2 border-t border-hairline/70">
+            ${p.tags.slice(0, 3).map(t => `<span class="text-[9.5px] font-mono px-2 py-0.5 rounded-full bg-paper border border-hairline text-slateMuted">${escapeHtml(t)}</span>`).join('')}
+          </div>
+        `;
+        card.addEventListener('click', () => openCaseDrawer(p));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openCaseDrawer(p);
+          }
+        });
+        marqueeTrack.appendChild(card);
+      });
+
+      const marqueeEl = document.getElementById('work-marquee');
+      let isDraggingMarquee = false, marqueeStartX = 0, marqueeScrollLeft = 0, marqueePaused = false;
+      marqueeEl.addEventListener('mouseenter', () => { marqueePaused = true; });
+      marqueeEl.addEventListener('mouseleave', () => { marqueePaused = false; isDraggingMarquee = false; });
+      marqueeEl.addEventListener('mousedown', (e) => {
+        isDraggingMarquee = true;
+        marqueeStartX = e.pageX - marqueeEl.offsetLeft;
+        marqueeScrollLeft = marqueeEl.scrollLeft;
+      });
+      window.addEventListener('mouseup', () => { isDraggingMarquee = false; });
+      marqueeEl.addEventListener('mousemove', (e) => {
+        if (!isDraggingMarquee) return;
+        e.preventDefault();
+        marqueeEl.scrollLeft = marqueeScrollLeft - ((e.pageX - marqueeEl.offsetLeft) - marqueeStartX) * 1.15;
+      });
+      document.getElementById('marquee-prev').addEventListener('click', () => marqueeEl.scrollBy({ left: -340, behavior: 'smooth' }));
+      document.getElementById('marquee-next').addEventListener('click', () => marqueeEl.scrollBy({ left: 340, behavior: 'smooth' }));
+
+      /* ----------------------------------------------------------
+         2. CASE STUDY SLIDE-OVER DRAWER
+      ---------------------------------------------------------- */
+      const drawerBackdrop = document.getElementById('case-drawer-backdrop');
+      const drawerPanel = document.getElementById('case-drawer-panel');
+      const drawerBody = document.getElementById('case-drawer-body');
+      const drawerFooter = document.getElementById('case-drawer-footer');
+
+      function openCaseDrawer(p) {
+        const repoUrl = safeUrl(p.repo);
+        const liveUrl = safeUrl(p.live);
+        drawerBody.innerHTML = `
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-mono uppercase tracking-wider mb-3" style="background:${escapeHtml(p.tabBg)};color:${escapeHtml(p.tabInk)};">${escapeHtml(p.tags[0])}</span>
+            <h3 id="drawer-title" class="font-serif italic text-4xl text-ink leading-tight">${escapeHtml(p.title)}</h3>
+          </div>
+          <div class="w-full h-44 rounded-lg overflow-hidden border border-hairline shadow-sm">${renderMiniPreview(p.preview)}</div>
+          <p class="text-sm text-ink/80 leading-relaxed">${escapeHtml(p.summary)}</p>
+          <div>
+            <h4 class="font-mono text-[10px] uppercase tracking-[0.2em] text-slateMuted mb-3">Architecture &amp; Highlights</h4>
+            <ul class="space-y-2 text-sm text-ink/80">${p.highlights.map(h => `<li class="flex items-start gap-2.5"><span class="text-cobalt">&bull;</span><span>${escapeHtml(h)}</span></li>`).join('')}</ul>
+          </div>
+          <div class="flex flex-wrap gap-2">${p.tags.map(t => `<span class="px-3 py-1 rounded-full border border-hairline bg-white text-[11px] font-mono text-ink/85">${escapeHtml(t)}</span>`).join('')}</div>
+        `;
+        drawerFooter.innerHTML = `
+          ${repoUrl ? `<a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-ink text-paper text-xs font-semibold hover:bg-cobalt transition-colors">View on GitHub &#8599;</a>` : ''}
+          ${liveUrl ? `<a href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-cobalt text-white text-xs font-semibold hover:bg-cobaltBright transition-colors">Live Demo &#8599;</a>` : ''}
+        `;
+        drawerBackdrop.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          drawerBackdrop.classList.remove('opacity-0');
+          drawerPanel.classList.remove('translate-x-full');
+        });
+      }
+      function closeCaseDrawer() {
+        drawerBackdrop.classList.add('opacity-0');
+        drawerPanel.classList.add('translate-x-full');
+        setTimeout(() => drawerBackdrop.classList.add('hidden'), REDUCED_MOTION ? 0 : 300);
+      }
+      document.getElementById('case-drawer-close').addEventListener('click', closeCaseDrawer);
+      drawerBackdrop.addEventListener('click', (e) => { if (e.target === drawerBackdrop) closeCaseDrawer(); });
+
+      /* ----------------------------------------------------------
+         3. LIVE GITHUB REPOSITORY SYNC
+      ---------------------------------------------------------- */
+      const GITHUB_API = 'https://api.github.com/users/Ujjwal-006/repos?sort=updated&per_page=100';
+      const CACHE_KEY = 'ujjwal_github_repos_v3';
+      let allRepos = [], activeLangFilter = 'All', activeSearch = '';
+      const LANG_COLORS = { Python: '#3572A5', TypeScript: '#3178C6', JavaScript: '#EAB308', HTML: '#E34C26', CSS: '#563D7C' };
+
+      function normCat(l) {
+        if (l === 'Python' || l === 'Jupyter Notebook') return 'Python';
+        if (l === 'TypeScript' || l === 'TSX') return 'TypeScript';
+        if (['HTML', 'CSS', 'JavaScript'].includes(l)) return 'HTML/Web';
+        return 'Other';
+      }
+
+      function renderRepos() {
+        const list = document.getElementById('repo-ledger-list');
+        const q = activeSearch.trim().toLowerCase();
+        const filtered = allRepos.filter((r) => {
+          const ml = activeLangFilter === 'All' || normCat(r.language) === activeLangFilter;
+          const mq = !q || (r.name || '').toLowerCase().includes(q) || (r.description || '').toLowerCase().includes(q);
+          return ml && mq;
+        });
+        if (!filtered.length) {
+          list.innerHTML = `<div class="py-10 text-center text-xs font-mono text-slateMuted">No repositories match that filter.</div>`;
+          requestAnimationFrame(buildContinuousInkPath);
+          return;
+        }
+        list.innerHTML = filtered.map((r) => {
+          const repoHref = safeUrl(r.html_url);
+          const liveHref = safeUrl(r.homepage);
+          const lang = r.language ? String(r.language) : '';
+          const stars = Number(r.stargazers_count) || 0;
+          return `
+            <div class="relative py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 hover:bg-cobalt/[0.025] px-2 -mx-2 rounded transition-colors">
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <a href="${escapeHtml(repoHref)}" target="_blank" rel="noopener noreferrer" class="font-semibold text-[14px] text-ink hover:text-cobalt">${escapeHtml(r.name)}</a>
+                  ${lang ? `<span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slateMuted"><span class="w-2 h-2 rounded-full" style="background:${escapeHtml(LANG_COLORS[lang] || '#64748B')}"></span>${escapeHtml(lang)}</span>` : ''}
+                  ${stars > 0 ? `<span class="text-[11px] font-mono text-slateMuted">&#9733; ${stars}</span>` : ''}
                 </div>
-                <!-- Top Shelf: Notched Match-Ticket Header -->
-                <header
-                  class="relative z-10 p-space-md md:p-space-lg flex items-center justify-between"
-                >
-                  <div
-                    class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-md py-space-xs rounded-DEFAULT shadow-lg"
-                  >
-                    <span class="w-2 h-2 rounded-full bg-on-primary-container animate-ping">
-                    </span>
-                    <span class="font-label-sm text-label-sm tracking-widest uppercase">
-                      MATCHDAY 01 // PORTFOLIO
-                    </span>
-                  </div>
-                  <div
-                    class="hidden sm:flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-md px-space-sm py-space-2xs rounded-DEFAULT"
-                  >
-                    <span class="font-label-sm text-label-sm text-secondary uppercase">
-                      LIVE TELEMETRY ACTIVE
-                    </span>
-                    <span class="text-on-surface-variant font-label-sm text-label-sm">
-                      |
-                    </span>
-                    <span class="font-label-sm text-label-sm text-on-surface">
-                      90'+4'
-                    </span>
-                  </div>
-                </header>
-                <!-- Center Core: Bold Editorial Typography -->
-                <div class="relative z-10 p-space-md md:p-space-lg my-auto">
-                  <div class="flex items-center gap-space-xs mb-space-xs">
-                    <span
-                      class="font-label-md text-label-md text-secondary tracking-widest uppercase"
-                    >
-                      OFFICIAL TEAM SHEET
-                    </span>
-                    <span class="text-primary font-label-md text-label-md">
-                      ///
-                    </span>
-                    <span class="font-label-md text-label-md text-on-surface-variant uppercase">
-                      Ujjwal portfolio
-                    </span>
-                  </div>
-                  <h1
-                    class="font-display-xl text-display-lg md:text-display-xl uppercase text-on-surface tracking-tight leading-none drop-shadow-xl m-0"
-                  >
-                    Ujjjwal
-                  </h1>
-                  <h2
-                    class="font-display-lg text-headline-md md:text-display-lg uppercase text-primary-fixed tracking-wide mt-space-2xs leading-none"
-                  >
-                    FULL-STACK DEVELOPER  &amp; Machine learning
-                  </h2>
-                  <p
-                    class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-space-md leading-relaxed"
-                  >
-                    Shipping high-throughput distributed systems, WebGL pitch simulations, and sports-grade telemetry engines, one fixture at a time.
-                  </p>
-                  <!-- Match Quick Stats Telemetry Strip -->
-                  <div class="grid grid-cols-3 gap-space-sm max-w-md mt-space-lg pt-space-md">
-                    <div
-                      class="bg-surface-container-high/60 backdrop-blur-sm p-space-sm rounded-DEFAULT"
-                    >
-                      <span
-                        class="font-label-sm text-label-sm text-on-surface-variant block uppercase"
-                      >
-                        ENGINE FPS
-                      </span>
-                      <span class="font-display-lg text-headline-md text-secondary">
-                        60.0
-                      </span>
-                    </div>
-                    <div
-                      class="bg-surface-container-high/60 backdrop-blur-sm p-space-sm rounded-DEFAULT"
-                    >
-                      <span
-                        class="font-label-sm text-label-sm text-on-surface-variant block uppercase"
-                      >
-                        SUCCESS RATE
-                      </span>
-                      <span class="font-display-lg text-headline-md text-on-surface">
-                        70%
-                      </span>
-                    </div>
-                    <div
-                      class="bg-surface-container-high/60 backdrop-blur-sm p-space-sm rounded-DEFAULT"
-                    >
-                      <span
-                        class="font-label-sm text-label-sm text-on-surface-variant block uppercase"
-                      >
-                        TACTICAL CAPS
-                      </span>
-                      <span class="font-display-lg text-headline-md text-primary-fixed">
-                        6
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <!-- Footer Shelf: Dual Corner Actions -->
-                <footer
-                  class="relative z-10 p-space-md md:p-space-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md bg-gradient-to-t from-surface-container-lowest to-transparent"
-                >
-                  <a
-                    class="group/link inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors"
-                    data-path="download-cv"
-                    href="/api/download-cv"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[16px] group-hover/link:translate-y-0.5 transition-transform text-secondary"
-                    >
-                      download
-                    </span>
-                    <span class="">
-                      DOWNLOAD OFFICIAL CV // PDF
-                    </span>
-                  </a>
-                  <a
-                    class="inline-flex items-center justify-center gap-space-xs bg-primary-container hover:bg-inverse-primary text-on-primary-container font-label-lg text-label-lg uppercase px-space-lg py-space-sm rounded-DEFAULT tracking-wider transition-all shadow-xl hover:shadow-primary-container/40"
-                    data-path="about"
-                    href="/about"
-                  >
-                    <span class="">
-                      VIEW MY PROFILE
-                    </span>
-                    <span class="material-symbols-outlined text-[18px]">
-                      arrow_forward
-                    </span>
-                  </a>
-                </footer>
-              </section>
-              <!-- Tile 2 — Tactical Announcement Card -->
-              <article
-                class="col-span-1 bg-surface-container p-space-lg rounded-lg shadow-xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors"
-              >
-                <div>
-                  <div class="flex items-center justify-between mb-space-sm">
-                    <div class="flex items-center gap-space-xs">
-                      <span class="w-1.5 h-1.5 rounded-full bg-primary-container">
-                      </span>
-                      <span
-                        class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest"
-                      >
-                        LATEST DISPATCH // SPRINT 14
-                      </span>
-                    </div>
-                    <span class="font-label-sm text-label-sm text-on-surface-variant">
-                      T-MINUS 2D
-                    </span>
-                  </div>
-                  <h3
-                    class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface group-hover:text-secondary transition-colors uppercase leading-snug"
-                  >
-                    CURRENTLY BUILDING: Hibrid Rag Chat System
-                  </h3>
-                  <p
-                    class="font-body-sm text-body-sm text-on-surface-variant mt-space-sm leading-relaxed"
-                  >
-                    Answer the question user ask to bot to get information of the website and the addtional detail related to the website.
-                  </p>
-                  <!-- Micro Telemetry Visualization (Lane Intercept Graph) -->
-                </div>
-                <div class="pt-space-md mt-space-md flex items-center justify-between">
-                  <a
-                    class="inline-flex items-center gap-space-2xs text-on-surface font-label-lg text-label-lg uppercase tracking-wider group-hover:text-primary transition-colors"
-                    data-path="scouting-reports"
-                    href="/about"
-                  >
-                    <span class="">
-                      READ DOSSIER
-                    </span>
-                    <span
-                      class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform"
-                    >
-                      arrow_forward
-                    </span>
-                  </a>
-                  <span class="font-label-sm text-label-sm text-on-surface-variant">
-                    4 MIN READ
-                  </span>
-                </div>
-              </article>
-              <!-- Tiles 3 & 4 — Side-by-Side Spotlight Cards -->
-              <div class="col-span-1 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
-                <!-- Spotlight Card A: Skill Showcase -->
-                <article
-                  class="relative overflow-hidden rounded-lg bg-gradient-to-br from-tertiary-container via-surface-container-low to-surface-container-lowest p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl group"
-                >
-                  <!-- Ambient Pitch Pattern -->
-                  <div class="absolute inset-0 opacity-15 pointer-events-none">
-                    <svg
-                      class="w-full h-full text-tertiary"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.2"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        cx="100%"
-                        cy="10%"
-                        r="60"
-                        stroke-dasharray="3 6"
-                      >
-                      </circle>
-                      <line
-                        x1="0"
-                        x2="200%"
-                        y1="800%"
-                        y2="200%"
-                      >
-                      </line>
-                      <rect
-                        height="90%"
-                        width="95%"
-                        x="2%"
-                        y="5%"
-                      >
-                      </rect>
-                    </svg>
-                  </div>
-                  <div class="relative z-10">
-                    <div class="flex items-center justify-between">
-                      <div
-                        class="w-10 h-10 rounded-full bg-surface-container-lowest/80 text-tertiary flex items-center justify-center font-label-sm text-label-sm font-bold shadow-inner"
-                      >
-                        <span class="material-symbols-outlined text-[20px]">
-                          view_in_ar
-                        </span>
-                      </div>
-                      <span class="font-label-sm text-label-sm text-tertiary uppercase">
-                        MOD 01
-                      </span>
-                    </div>
-                    <span
-                      class="font-label-sm text-label-sm text-tertiary/90 uppercase tracking-widest block mt-space-md"
-                    >
-                      SKILL SPOTLIGHT
-                    </span>
-                    <h4
-                      class="font-headline-sm text-headline-sm text-on-surface uppercase tracking-tight leading-tight mt-space-2xs"
-                    >
-                       Python &amp; Machine Learning
-                    </h4>
-                  </div>
-                  <div class="relative z-10 pt-space-md">
-                    <a
-                      class="inline-flex items-center gap-space-2xs text-tertiary hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors"
-                      data-path="projects"
-                      href="/projects"
-                    >
-                      <span class="">
-                        INSPECT
-                      </span>
-                      <span class="material-symbols-outlined text-[14px]">
-                        arrow_forward
-                      </span>
-                    </a>
-                  </div>
-                </article>
-                <!-- Spotlight Card B: Honours & Trophy Showcase -->
-                <article
-                  class="relative overflow-hidden rounded-lg bg-gradient-to-br from-secondary-container/30 via-surface-container-low to-surface-container-lowest p-space-md flex flex-col justify-between shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl group"
-                >
-                  <!-- Ambient Pitch Pattern -->
-                  <div class="absolute inset-0 opacity-15 pointer-events-none">
-                    <svg
-                      class="w-full h-full text-secondary"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.2"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        cx="10%"
-                        cy="90%"
-                        r="54"
-                      >
-                      </circle>
-                      <line
-                        stroke-dasharray="4 6"
-                        x1="50%"
-                        x2="50%"
-                        y1="0"
-                        y2="100%"
-                      >
-                      </line>
-                      <line
-                        x1="0"
-                        x2="100%"
-                        y1="35%"
-                        y2="35%"
-                      >
-                      </line>
-                    </svg>
-                  </div>
-                  <div class="relative z-10">
-                    <div class="flex items-center justify-between">
-                      <div
-                        class="w-10 h-10 rounded-full bg-surface-container-lowest/80 text-secondary flex items-center justify-center font-label-sm text-label-sm font-bold shadow-inner"
-                      >
-                        <span
-                          class="material-symbols-outlined text-[20px]"
-                          style="font-variation-settings: &quot;FILL&quot; 1;"
-                        >
-                          emoji_events
-                        </span>
-                      </div>
-                      <span class="font-label-sm text-label-sm text-secondary uppercase">
-                        HON 01
-                      </span>
-                    </div>
-                    <span
-                      class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mt-space-md"
-                    >
-                      HONOURS SPOTLIGHT
-                    </span>
-                    <h4
-                      class="font-headline-sm text-headline-sm text-on-surface uppercase tracking-tight leading-tight mt-space-2xs"
-                    >
-                      ISRO Online Certificate in Machine Learning
-                    </h4>
-                  </div>
-                  <div class="relative z-10 pt-space-md">
-                    <a
-                      class="inline-flex items-center gap-space-2xs text-secondary hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors"
-                      data-path="trophy-room"
-                      href="/attributes"
-                    >
-                      <span class="">
-                        VERIFY
-                      </span>
-                      <span class="material-symbols-outlined text-[14px]">
-                        arrow_forward
-                      </span>
-                    </a>
-                  </div>
-                </article>
+                <p class="text-[12.5px] text-ink/70 mt-0.5 line-clamp-2">${escapeHtml(r.description || 'Open-source repository by Ujjwal Turkar.')}</p>
+              </div>
+              <div class="flex items-center gap-2.5 shrink-0">
+                ${liveHref ? `<a href="${escapeHtml(liveHref)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-cobalt hover:underline">Live &#8599;</a>` : ''}
+                <a href="${escapeHtml(repoHref)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono px-3 py-1 rounded-full border border-hairline bg-white hover:border-cobalt hover:text-cobalt transition-colors">View Repo &#8599;</a>
               </div>
             </div>
-          </div>
-        </div>
-      </main>
-    </div>
-<script>
-(function () {
-  var nav = document.querySelector('aside nav[data-active-classes]');
-  if (!nav) return;
-  var active = (nav.getAttribute('data-active-classes') || '').split(/\s+/).filter(Boolean);
-  var inactive = ['text-on-primary-container', 'hover:text-on-surface'];
-  var aliases = {
-    '': 'home', 'index': 'home', 'hero_page': 'home',
-    'about': 'about', 'about_me': 'about', 'about me': 'about',
-    'project': 'projects', 'projects': 'projects',
-    'experience': 'experience', 'contect_and_match_record': 'experience',
-    'contact': 'contact', 'transfer_desk': 'contact',
-    'atribute': 'trophy-room', 'trophy-room': 'trophy-room'
-  };
-  var key = decodeURIComponent(location.pathname.split('/').pop().replace(/\.html$/, ''));
-  var route = aliases[key] || key;
-  nav.querySelectorAll('a[data-path]').forEach(function (link) {
-    var isActive = link.getAttribute('data-path') === route ||
-      (!route && link.getAttribute('href') === '/');
-    link.classList.remove.apply(link.classList, isActive ? inactive : active);
-    link.classList.add.apply(link.classList, isActive ? active : inactive);
-    if (isActive) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
-  });
-})();
-</script>
-  </body>
+          `;
+        }).join('');
+        requestAnimationFrame(buildContinuousInkPath);
+      }
+
+      async function fetchGitHubRepos(force = false) {
+        const statusEl = document.getElementById('repo-sync-status');
+        const heroCountEl = document.getElementById('hero-repo-count-label');
+        if (!force) {
+          try {
+            const cached = sessionStorage.getItem(CACHE_KEY);
+            if (cached) {
+              const parsed = JSON.parse(cached);
+              if (Array.isArray(parsed) && parsed.length) {
+                allRepos = parsed;
+                statusEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>${allRepos.length} repos (cached)`;
+                heroCountEl.textContent = `GitHub · ${allRepos.length} repos`;
+                renderRepos();
+                return;
+              }
+            }
+          } catch {}
+        }
+        try {
+          const res = await fetch(GITHUB_API, { headers: { Accept: 'application/vnd.github+json' } });
+          if (!res.ok) throw new Error('rate');
+          const data = await res.json();
+          if (Array.isArray(data) && data.length) {
+            allRepos = data.filter(r => !r.fork || r.stargazers_count > 0);
+            try { sessionStorage.setItem(CACHE_KEY, JSON.stringify(allRepos)); } catch {}
+            statusEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Live &middot; ${allRepos.length} repos`;
+            heroCountEl.textContent = `GitHub · ${allRepos.length} repos`;
+            renderRepos();
+            return;
+          }
+          throw new Error('empty');
+        } catch {
+          allRepos = FALLBACK_REPOS;
+          statusEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Archive fallback (${allRepos.length})`;
+          renderRepos();
+        }
+      }
+
+      document.querySelectorAll('.repo-filter').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.repo-filter').forEach(b => {
+            b.classList.remove('active', 'bg-ink', 'text-paper', 'border-ink');
+            b.classList.add('bg-white', 'text-ink/75', 'border-hairline');
+          });
+          btn.classList.add('active', 'bg-ink', 'text-paper', 'border-ink');
+          btn.classList.remove('bg-white', 'text-ink/75', 'border-hairline');
+          activeLangFilter = btn.dataset.filter;
+          renderRepos();
+        });
+      });
+      document.getElementById('repo-search-input').addEventListener('input', (e) => { activeSearch = e.target.value; renderRepos(); });
+      document.getElementById('repo-refresh-btn').addEventListener('click', () => fetchGitHubRepos(true));
+
+      /* ----------------------------------------------------------
+         4. HANGING TOOL TAGS (Damped Spring Pendulum)
+      ---------------------------------------------------------- */
+      const toolTags = Array.from(document.querySelectorAll('.hanging-tag')).map((el) => ({ el, angle: 0, vel: 0 }));
+      toolTags.forEach((tag, idx) => {
+        const kick = (dir) => { if (!REDUCED_MOTION) tag.vel += (dir || (idx % 2 === 0 ? 1 : -1)) * (120 + Math.random() * 55); };
+        tag.el.addEventListener('mouseenter', (e) => {
+          const r = tag.el.getBoundingClientRect();
+          kick(e.clientX < r.left + r.width / 2 ? 1 : -1);
+        });
+        tag.el.addEventListener('click', () => kick());
+      });
+
+      /* ----------------------------------------------------------
+         5. NAV & CONTACT MODAL
+      ---------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      }
+      mobileMenuBtn.addEventListener('click', () => setMobileMenu(mobileMenu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-nav-link').forEach(l => l.addEventListener('click', () => setMobileMenu(false)));
+
+      const contactBackdrop = document.getElementById('contact-modal-backdrop');
+      const contactToast = document.getElementById('contact-toast');
+      const openContact = () => {
+        contactToast.classList.add('hidden');
+        contactBackdrop.classList.remove('hidden');
+        contactBackdrop.classList.add('flex');
+        requestAnimationFrame(() => contactBackdrop.classList.remove('opacity-0'));
+      };
+      const closeContact = () => {
+        contactBackdrop.classList.add('opacity-0');
+        setTimeout(() => { contactBackdrop.classList.add('hidden'); contactBackdrop.classList.remove('flex'); }, REDUCED_MOTION ? 0 : 280);
+      };
+      document.getElementById('nav-cta-btn').addEventListener('click', openContact);
+      document.getElementById('mobile-cta-btn').addEventListener('click', () => { setMobileMenu(false); openContact(); });
+      document.getElementById('contact-open-btn').addEventListener('click', openContact);
+      document.getElementById('contact-modal-close').addEventListener('click', closeContact);
+      contactBackdrop.addEventListener('click', (e) => { if (e.target === contactBackdrop) closeContact(); });
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const msg = document.getElementById('contact-message').value.trim();
+        contactToast.classList.remove('hidden');
+        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Hello Ujjwal — from ' + name)}&body=${encodeURIComponent(msg + '\n\n— ' + name + ' (' + email + ')')}`;
+      });
+      window.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCaseDrawer(); closeContact(); setMobileMenu(false); } });
+
+      /* ----------------------------------------------------------
+         6. HERO FREEHAND DRAWING CANVAS
+      ---------------------------------------------------------- */
+      const heroSection = document.getElementById('hero');
+      const heroDrawCanvas = document.getElementById('hero-draw-canvas');
+      const heroCtx = heroDrawCanvas.getContext('2d');
+      const clearInkBtn = document.getElementById('clear-ink-btn');
+
+      let isDrawing = false, lastDrawPt = null, userHasDrawn = false;
+      let introRunning = !REDUCED_MOTION;
+      let activePenTarget = { x: window.innerWidth * 0.62, y: window.innerHeight * 0.36, mode: 'intro' };
+
+      function resizeHeroDrawCanvas() {
+        const rect = heroSection.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        heroDrawCanvas.width = Math.max(1, Math.floor(rect.width * dpr));
+        heroDrawCanvas.height = Math.max(1, Math.floor(rect.height * dpr));
+        heroDrawCanvas.style.width = `${rect.width}px`;
+        heroDrawCanvas.style.height = `${rect.height}px`;
+        heroCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        heroCtx.lineCap = 'round';
+        heroCtx.lineJoin = 'round';
+      }
+      function getHeroCoords(e) {
+        const rect = heroDrawCanvas.getBoundingClientRect();
+        const cx = e.touches ? e.touches[0].clientX : e.clientX;
+        const cy = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: cx - rect.left, y: cy - rect.top, cx, cy };
+      }
+      function startDraw(e) {
+        if (e.target.closest('a, button')) return;
+        isDrawing = true;
+        lastDrawPt = getHeroCoords(e);
+        if (!userHasDrawn) {
+          userHasDrawn = true;
+          clearInkBtn.classList.remove('hidden');
+          clearInkBtn.classList.add('inline-flex');
+        }
+        activePenTarget.mode = 'draw';
+        activePenTarget.x = lastDrawPt.cx;
+        activePenTarget.y = lastDrawPt.cy;
+      }
+      function moveDraw(e) {
+        const pt = getHeroCoords(e);
+        if (!isDrawing) {
+          if (window.scrollY < 140 && !introRunning) {
+            activePenTarget.mode = 'hover';
+            activePenTarget.x = pt.cx;
+            activePenTarget.y = pt.cy;
+          }
+          return;
+        }
+        if (e.cancelable) e.preventDefault();
+        const dist = Math.hypot(pt.x - lastDrawPt.x, pt.y - lastDrawPt.y);
+        if (dist < 1.2) return;
+        const width = Math.max(1.1, Math.min(3.8, 4.1 - dist * 0.11));
+        heroCtx.beginPath();
+        heroCtx.strokeStyle = 'rgba(15, 31, 75, 0.86)';
+        heroCtx.lineWidth = width;
+        heroCtx.moveTo(lastDrawPt.x, lastDrawPt.y);
+        heroCtx.quadraticCurveTo(lastDrawPt.x, lastDrawPt.y, pt.x, pt.y);
+        heroCtx.stroke();
+        activePenTarget.x = pt.cx;
+        activePenTarget.y = pt.cy;
+        lastDrawPt = pt;
+      }
+      function endDraw() { isDrawing = false; lastDrawPt = null; }
+      heroDrawCanvas.addEventListener('mousedown', startDraw);
+      heroDrawCanvas.addEventListener('mousemove', moveDraw);
+      window.addEventListener('mouseup', endDraw);
+      heroDrawCanvas.addEventListener('touchstart', startDraw, { passive: true });
+      heroDrawCanvas.addEventListener('touchmove', moveDraw, { passive: false });
+      window.addEventListener('touchend', endDraw);
+      clearInkBtn.addEventListener('click', () => {
+        heroCtx.clearRect(0, 0, heroDrawCanvas.width, heroDrawCanvas.height);
+        userHasDrawn = false;
+        clearInkBtn.classList.add('hidden');
+        clearInkBtn.classList.remove('inline-flex');
+      });
+
+      /* ----------------------------------------------------------
+         7. FULL-PAGE CONTINUOUS SVG INK LINE (Synced to Scroll)
+      ---------------------------------------------------------- */
+      const pageRoot = document.getElementById('page-root');
+      const inkSvg = document.getElementById('continuous-ink-svg');
+      const inkPath = document.getElementById('continuous-ink-path');
+      const inkNibDot = document.getElementById('ink-nib-dot');
+      let inkTotalLength = 1;
+
+      function getRelCenter(el) {
+        const rr = pageRoot.getBoundingClientRect();
+        const r = el.getBoundingClientRect();
+        return {
+          x: r.left - rr.left + r.width / 2,
+          y: r.top - rr.top + r.height / 2,
+          left: r.left - rr.left,
+          right: r.right - rr.left,
+          top: r.top - rr.top,
+          bottom: r.bottom - rr.top,
+          w: r.width,
+          h: r.height,
+        };
+      }
+
+      function buildContinuousInkPath() {
+        const rr = pageRoot.getBoundingClientRect();
+        const W = Math.max(320, rr.width);
+        const H = Math.max(1000, rr.height);
+        inkSvg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+        inkSvg.style.height = `${H}px`;
+
+        const pHero = getRelCenter(document.getElementById('hero-portfolio-svg'));
+        const pAbout = getRelCenter(document.getElementById('ink-anchor-about'));
+        const pJourney = getRelCenter(document.getElementById('ink-anchor-journey-rail'));
+        const badges = Array.from(document.querySelectorAll('.ink-process-anchor'));
+        const pWork = getRelCenter(document.getElementById('work'));
+        const pRepos = getRelCenter(document.getElementById('repo-ledger-list'));
+        const pTools = getRelCenter(document.getElementById('ink-anchor-tools-wire'));
+        const pSeal = getRelCenter(document.getElementById('ink-anchor-seal'));
+
+        const mobile = IS_MOBILE();
+        const leftGutter = mobile ? 10 : Math.max(22, pJourney.left - 24);
+        const repoRailX = mobile ? Math.max(10, pRepos.left + 8) : Math.max(18, pRepos.left + 3);
+        const reposTop = pRepos.top;
+        const reposBottom = Math.max(pRepos.top + 24, pRepos.bottom);
+
+        // Detect every visual row of hanging tool tags (using unrotated layout offsets so pendulum swings never jitter the wire)
+        const toolsContainer = document.getElementById('ink-anchor-tools-wire');
+        const toolsBgWires = document.getElementById('tools-bg-wires');
+        const tagEls = Array.from(toolsContainer.querySelectorAll('.hanging-tag'));
+        const rowLocalYs = [];
+        for (const el of tagEls) {
+          let localTop = 0;
+          let cur = el;
+          while (cur && cur !== toolsContainer) {
+            localTop += cur.offsetTop;
+            cur = cur.offsetParent;
+          }
+          const wireLocalY = Math.round(localTop - 15);
+          if (!rowLocalYs.some(y => Math.abs(y - wireLocalY) < 24)) {
+            rowLocalYs.push(wireLocalY);
+          }
+        }
+        rowLocalYs.sort((a, b) => a - b);
+        if (!rowLocalYs.length) rowLocalYs.push(24);
+
+        // Render faint background guide wire behind every row so no tag hangs unattached
+        if (toolsBgWires) {
+          const wiresHtml = rowLocalYs
+            .map(y => `<div class="absolute left-3.5 right-3.5 sm:left-0 sm:right-0 h-[1.5px] bg-ink/15" style="top:${y}px;"></div>`)
+            .join('');
+          if (toolsBgWires.dataset.sig !== wiresHtml) {
+            toolsBgWires.innerHTML = wiresHtml;
+            toolsBgWires.dataset.sig = wiresHtml;
+          }
+        }
+
+        const wireY0 = pTools.top + rowLocalYs[0];
+        const wireLeft = mobile ? Math.max(18, pTools.left + 14) : Math.max(10, pTools.left);
+        const wireRight = mobile ? Math.min(W - 18, pTools.right - 14) : Math.min(W - 10, pTools.right);
+
+        // Anchor start EXACTLY to the endpoint of the hero calligraphy tail flourish (zero gap at any viewport size)
+        const heroSvgEl = document.getElementById('hero-portfolio-svg');
+        const tailEl = document.getElementById('hero-tail-flourish');
+        let startX = pHero.left + pHero.w * (560 / 920);
+        let startY = pHero.top + pHero.h * (198 / 265);
+        if (heroSvgEl && tailEl && typeof tailEl.getScreenCTM === 'function') {
+          const ctm = tailEl.getScreenCTM();
+          if (ctm) {
+            const endPt = tailEl.getPointAtLength(tailEl.getTotalLength());
+            const svgPt = heroSvgEl.createSVGPoint();
+            svgPt.x = endPt.x;
+            svgPt.y = endPt.y;
+            const screenPt = svgPt.matrixTransform(ctm);
+            startX = screenPt.x - rr.left;
+            startY = screenPt.y - rr.top;
+          }
+        }
+
+        let d = `M ${startX.toFixed(1)} ${startY.toFixed(1)}`;
+        if (mobile) {
+          d += ` C ${(startX - 28).toFixed(1)} ${(startY + 14).toFixed(1)}, ${(W - 14).toFixed(1)} ${(startY + 120).toFixed(1)}, ${(Math.min(W - 16, pAbout.right - 8)).toFixed(1)} ${(pAbout.top - 10).toFixed(1)}`;
+          d += ` C ${(W - 12).toFixed(1)} ${(pAbout.bottom + 45).toFixed(1)}, ${(leftGutter + 10).toFixed(1)} ${(pAbout.bottom + 20).toFixed(1)}, ${leftGutter.toFixed(1)} ${(pJourney.top - 8).toFixed(1)}`;
+        } else {
+          d += ` C ${(startX - 42).toFixed(1)} ${(startY + 20).toFixed(1)}, ${(pHero.right + 50).toFixed(1)} ${(pHero.bottom + 120).toFixed(1)}, ${(pAbout.right + 16).toFixed(1)} ${(pAbout.top - 12).toFixed(1)}`;
+          d += ` C ${(pAbout.right + 20).toFixed(1)} ${(pAbout.bottom + 70).toFixed(1)}, ${(leftGutter + 10).toFixed(1)} ${(pAbout.bottom + 30).toFixed(1)}, ${leftGutter.toFixed(1)} ${(pJourney.top - 10).toFixed(1)}`;
+        }
+        // Glide cleanly along left rail of Journey timeline
+        d += ` L ${leftGutter.toFixed(1)} ${(pJourney.bottom + 10).toFixed(1)}`;
+
+        // Process circles: 2x2 S-curve on phone, horizontal straight line on desktop
+        if (badges.length === 4) {
+          const b0 = getRelCenter(badges[0]);
+          const b1 = getRelCenter(badges[1]);
+          const b2 = getRelCenter(badges[2]);
+          const b3 = getRelCenter(badges[3]);
+          if (mobile) {
+            d += ` C ${leftGutter.toFixed(1)} ${(pJourney.bottom + 70).toFixed(1)}, ${(b0.left - 14).toFixed(1)} ${b0.y.toFixed(1)}, ${b0.x.toFixed(1)} ${b0.y.toFixed(1)}`;
+            d += ` L ${b1.x.toFixed(1)} ${b1.y.toFixed(1)}`;
+            d += ` C ${(b1.x + 28).toFixed(1)} ${(b1.y + 42).toFixed(1)}, ${(b2.x - 28).toFixed(1)} ${(b2.y - 42).toFixed(1)}, ${b2.x.toFixed(1)} ${b2.y.toFixed(1)}`;
+            d += ` L ${b3.x.toFixed(1)} ${b3.y.toFixed(1)}`;
+            d += ` C ${(b3.x + 22).toFixed(1)} ${(b3.y + 46).toFixed(1)}, ${(repoRailX + 18).toFixed(1)} ${(pWork.top + 30).toFixed(1)}, ${repoRailX.toFixed(1)} ${(pWork.top + 70).toFixed(1)}`;
+          } else {
+            d += ` C ${leftGutter.toFixed(1)} ${(pJourney.bottom + 90).toFixed(1)}, ${(b0.left - 36).toFixed(1)} ${b0.y.toFixed(1)}, ${b0.x.toFixed(1)} ${b0.y.toFixed(1)}`;
+            d += ` L ${b3.x.toFixed(1)} ${b3.y.toFixed(1)}`;
+            d += ` C ${(b3.x + 110).toFixed(1)} ${(b3.y + 40).toFixed(1)}, ${(pWork.left + 120).toFixed(1)} ${(pWork.top + 60).toFixed(1)}, ${repoRailX.toFixed(1)} ${(pWork.top + 110).toFixed(1)}`;
+          }
+        } else {
+          d += ` L ${repoRailX.toFixed(1)} ${(reposTop - 20).toFixed(1)}`;
+        }
+
+        // Sweep cleanly down the left edge covering ALL repositories in the ledger
+        d += ` L ${repoRailX.toFixed(1)} ${reposTop.toFixed(1)}`;
+        d += ` L ${repoRailX.toFixed(1)} ${reposBottom.toFixed(1)}`;
+
+        // Organic curve from bottom of repository ledger into left end of the first Tools row wire
+        d += ` C ${repoRailX.toFixed(1)} ${(reposBottom + 85).toFixed(1)}, ${Math.max(10, wireLeft - 14).toFixed(1)} ${(wireY0 - 85).toFixed(1)}, ${wireLeft.toFixed(1)} ${wireY0.toFixed(1)}`;
+
+        // Serpentine ink wire covering EVERY row of hanging tool tags (1 row desktop, 2 rows tablet, 4 rows mobile)
+        let endedOnRight = true;
+        rowLocalYs.forEach((localY, idx) => {
+          const ry = pTools.top + localY;
+          const goRight = idx % 2 === 0;
+          if (idx > 0) {
+            const prevY = pTools.top + rowLocalYs[idx - 1];
+            const midY = (prevY + ry) / 2;
+            const turnX = goRight ? Math.max(6, wireLeft - 14) : Math.min(W - 6, wireRight + 14);
+            const targetX = goRight ? wireLeft : wireRight;
+            d += ` C ${turnX.toFixed(1)} ${(prevY + 24).toFixed(1)}, ${turnX.toFixed(1)} ${(midY + 12).toFixed(1)}, ${targetX.toFixed(1)} ${ry.toFixed(1)}`;
+          }
+          const endX = goRight ? wireRight : wireLeft;
+          d += ` L ${endX.toFixed(1)} ${ry.toFixed(1)}`;
+          endedOnRight = goRight;
+        });
+
+        // Graceful final swoop from the end of the last Tools row to the left edge of the crimson wax seal
+        const lastWireY = pTools.top + rowLocalYs[rowLocalYs.length - 1];
+        const sealEndX = Math.max(40, pSeal.left - 18);
+        const sealEndY = pSeal.y + 8;
+        if (endedOnRight) {
+          d += ` C ${(wireRight + 16).toFixed(1)} ${(lastWireY + 140).toFixed(1)}, ${(W * 0.25).toFixed(1)} ${(sealEndY - 220).toFixed(1)}, ${sealEndX.toFixed(1)} ${sealEndY.toFixed(1)}`;
+        } else {
+          d += ` C ${Math.max(8, wireLeft - 16).toFixed(1)} ${(lastWireY + 130).toFixed(1)}, ${(W * 0.22).toFixed(1)} ${(sealEndY - 190).toFixed(1)}, ${sealEndX.toFixed(1)} ${sealEndY.toFixed(1)}`;
+        }
+
+        inkPath.setAttribute('d', d);
+        inkTotalLength = inkPath.getTotalLength();
+        inkPath.style.strokeDasharray = `${inkTotalLength}`;
+
+        if (REDUCED_MOTION) {
+          inkPath.style.strokeDashoffset = '0';
+          inkNibDot.setAttribute('opacity', '0');
+          const ptEnd = inkPath.getPointAtLength(inkTotalLength);
+          const svgRect = inkSvg.getBoundingClientRect();
+          activePenTarget.x = Math.max(36, Math.min(window.innerWidth - 36, ptEnd.x + svgRect.left));
+          activePenTarget.y = Math.max(72, Math.min(window.innerHeight - 60, ptEnd.y + svgRect.top));
+        } else {
+          updateScrollInk();
+        }
+      }
+
+      function updateScrollInk() {
+        if (REDUCED_MOTION) return;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const progress = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+        const drawProg = Math.max(0, Math.min(1, progress * 1.02));
+        inkPath.style.strokeDashoffset = `${inkTotalLength * (1 - drawProg)}`;
+
+        if (window.scrollY > 4) {
+          const pt = inkPath.getPointAtLength(drawProg * inkTotalLength);
+          const svgRect = inkSvg.getBoundingClientRect();
+          const vx = pt.x + svgRect.left;
+          const vy = pt.y + svgRect.top;
+          inkNibDot.setAttribute('cx', pt.x.toFixed(1));
+          inkNibDot.setAttribute('cy', pt.y.toFixed(1));
+          inkNibDot.setAttribute('opacity', '0.9');
+
+          if (!isDrawing) {
+            activePenTarget.mode = 'scroll';
+            activePenTarget.x = Math.max(36, Math.min(window.innerWidth - 36, vx));
+            activePenTarget.y = Math.max(72, Math.min(window.innerHeight - 60, vy));
+          }
+        } else {
+          inkNibDot.setAttribute('opacity', '0');
+        }
+      }
+
+      /* ----------------------------------------------------------
+         8. THREE.JS 3D FOUNTAIN PEN (Sleek diagonal hold + soft cast shadow)
+      ---------------------------------------------------------- */
+      const penCanvas = document.getElementById('pen-canvas');
+      let renderer, scene, camera, penGroup, penPivot, shadowMesh;
+      const penState = { x: window.innerWidth * 0.52, y: window.innerHeight * 0.36, tx: window.innerWidth * 0.52, ty: window.innerHeight * 0.36, rotZ: -0.78 };
+
+      function init3DPen() {
+        if (!window.THREE) return;
+        scene = new THREE.Scene();
+        camera = new THREE.PerspectiveCamera(32, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(0, 0, 14.5);
+
+        renderer = new THREE.WebGLRenderer({ canvas: penCanvas, alpha: true, antialias: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(window.innerWidth, window.innerHeight);
+
+        scene.add(new THREE.AmbientLight(0xfffcf5, 0.9));
+        const key = new THREE.DirectionalLight(0xffffff, 1.25);
+        key.position.set(7, 10, 12);
+        scene.add(key);
+        const rim = new THREE.DirectionalLight(0xbfdbfe, 0.75);
+        rim.position.set(-8, -3, 6);
+        scene.add(rim);
+
+        // Soft diffused diagonal cast shadow
+        const sCanvas = document.createElement('canvas');
+        sCanvas.width = 256; sCanvas.height = 64;
+        const sCtx = sCanvas.getContext('2d');
+        const grad = sCtx.createLinearGradient(12, 32, 240, 32);
+        grad.addColorStop(0, 'rgba(18, 22, 33, 0.24)');
+        grad.addColorStop(0.5, 'rgba(18, 22, 33, 0.10)');
+        grad.addColorStop(1, 'rgba(18, 22, 33, 0)');
+        sCtx.fillStyle = grad;
+        sCtx.beginPath();
+        sCtx.ellipse(115, 32, 108, 13, 0, 0, Math.PI * 2);
+        sCtx.fill();
+        shadowMesh = new THREE.Mesh(
+          new THREE.PlaneGeometry(3.2, 0.52),
+          new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sCanvas), transparent: true, depthWrite: false })
+        );
+        shadowMesh.rotation.z = 0.72;
+        scene.add(shadowMesh);
+
+        penGroup = new THREE.Group();
+        penPivot = new THREE.Group();
+        penGroup.add(penPivot);
+
+        const navyMat = new THREE.MeshStandardMaterial({ color: 0x0c1b44, roughness: 0.16, metalness: 0.42 });
+        const goldMat = new THREE.MeshStandardMaterial({ color: 0xd9b343, roughness: 0.2, metalness: 0.92 });
+        const steelMat = new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.16, metalness: 0.92 });
+        const gripMat = new THREE.MeshStandardMaterial({ color: 0x161b28, roughness: 0.32, metalness: 0.3 });
+
+        // Fine split nib at origin
+        const nib = new THREE.Mesh(new THREE.ConeGeometry(0.105, 0.56, 4), goldMat);
+        nib.position.set(0, 0.28, 0);
+        nib.rotation.x = Math.PI;
+        nib.rotation.y = Math.PI / 4;
+        nib.scale.set(1.0, 1.0, 0.32);
+        penPivot.add(nib);
+
+        const slit = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.32, 0.08), gripMat);
+        slit.position.set(0, 0.24, 0.01);
+        penPivot.add(slit);
+
+        const tip = new THREE.Mesh(new THREE.SphereGeometry(0.022, 10, 10), steelMat);
+        tip.position.set(0, 0.01, 0);
+        penPivot.add(tip);
+
+        const grip = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.095, 0.72, 24), gripMat);
+        grip.position.set(0, 0.85, 0);
+        penPivot.add(grip);
+
+        const collar = new THREE.Mesh(new THREE.CylinderGeometry(0.155, 0.148, 0.075, 24), goldMat);
+        collar.position.set(0, 1.24, 0);
+        penPivot.add(collar);
+
+        const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.168, 0.15, 2.35, 24), navyMat);
+        barrel.position.set(0, 2.45, 0);
+        penPivot.add(barrel);
+
+        const band = new THREE.Mesh(new THREE.CylinderGeometry(0.176, 0.176, 0.12, 24), goldMat);
+        band.position.set(0, 2.86, 0);
+        penPivot.add(band);
+
+        const finial = new THREE.Mesh(new THREE.CylinderGeometry(0.118, 0.168, 0.45, 24), navyMat);
+        finial.position.set(0, 3.84, 0);
+        penPivot.add(finial);
+
+        const capGold = new THREE.Mesh(new THREE.SphereGeometry(0.118, 18, 18), goldMat);
+        capGold.position.set(0, 4.06, 0);
+        capGold.scale.set(1, 0.6, 1);
+        penPivot.add(capGold);
+
+        const clip = new THREE.Mesh(new THREE.BoxGeometry(0.048, 1.12, 0.04), goldMat);
+        clip.position.set(0.185, 3.24, 0.02);
+        penPivot.add(clip);
+
+        // Diagonal classic right-handed nib angle
+        penPivot.rotation.set(0.28, 0.14, -0.78);
+        scene.add(penGroup);
+        updatePenScale();
+      }
+
+      function updatePenScale() {
+        if (!penGroup) return;
+        const s = IS_MOBILE() ? 0.42 : 0.72;
+        penGroup.scale.set(s, s, s);
+        if (shadowMesh) shadowMesh.scale.set(s, s, 1);
+      }
+
+      function screenToWorld(sx, sy) {
+        const ndcX = (sx / window.innerWidth) * 2 - 1;
+        const ndcY = -(sy / window.innerHeight) * 2 + 1;
+        const vFov = (camera.fov * Math.PI) / 180;
+        const h = 2 * Math.tan(vFov / 2) * camera.position.z;
+        return { x: ndcX * (h * camera.aspect / 2), y: ndcY * (h / 2) };
+      }
+
+      /* ----------------------------------------------------------
+         9. HERO CALLIGRAPHY AUTO-WRITE REVEAL
+      ---------------------------------------------------------- */
+      function runHeroIntro() {
+        const clipRect = document.getElementById('calligraphy-clip-rect');
+        const svgEl = document.getElementById('hero-portfolio-svg');
+        if (REDUCED_MOTION) {
+          clipRect.setAttribute('width', '920');
+          introRunning = false;
+          activePenTarget.x = window.innerWidth * 0.72;
+          activePenTarget.y = window.innerHeight * 0.36;
+          return;
+        }
+
+        clipRect.setAttribute('width', '0');
+        const start = performance.now();
+        const duration = 2300;
+
+        function tick(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 2.0);
+          const w = 135 + eased * 785;
+          clipRect.setAttribute('width', w.toFixed(1));
+
+          if (!isDrawing && window.scrollY < 80 && svgEl) {
+            const ctm = svgEl.getScreenCTM();
+            if (ctm) {
+              const pt = svgEl.createSVGPoint();
+              pt.x = Math.min(820, w - 20);
+              pt.y = 148 + Math.sin(t * Math.PI * 10) * 18;
+              const sp = pt.matrixTransform(ctm);
+              activePenTarget.x = sp.x;
+              activePenTarget.y = sp.y;
+            }
+          }
+
+          if (t < 1 && !isDrawing) {
+            requestAnimationFrame(tick);
+          } else {
+            clipRect.setAttribute('width', '920');
+            introRunning = false;
+            buildContinuousInkPath();
+            if (!isDrawing && window.scrollY <= 4 && svgEl) {
+              const tailEl = document.getElementById('hero-tail-flourish');
+              if (tailEl && typeof tailEl.getScreenCTM === 'function') {
+                const ctm = tailEl.getScreenCTM();
+                if (ctm) {
+                  const endPt = tailEl.getPointAtLength(tailEl.getTotalLength());
+                  const svgPt = svgEl.createSVGPoint();
+                  svgPt.x = endPt.x;
+                  svgPt.y = endPt.y;
+                  const sp = svgPt.matrixTransform(ctm);
+                  activePenTarget.x = sp.x;
+                  activePenTarget.y = sp.y;
+                }
+              }
+            }
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+
+      /* ----------------------------------------------------------
+         10. MASTER 60FPS ANIMATION LOOP
+      ---------------------------------------------------------- */
+      let lastFrame = performance.now();
+      function animate(now) {
+        const dt = Math.min(0.05, (now - lastFrame) / 1000);
+        lastFrame = now;
+
+        // Gentle marquee auto-drift
+        if (!REDUCED_MOTION && !marqueePaused && !isDraggingMarquee && marqueeEl) {
+          marqueeEl.scrollLeft += dt * 20;
+          if (marqueeEl.scrollLeft + marqueeEl.clientWidth >= marqueeEl.scrollWidth - 2) {
+            marqueeEl.scrollLeft = 0;
+          }
+        }
+
+        // Hanging tool tags damped spring pendulum
+        if (!REDUCED_MOTION) {
+          for (let i = 0; i < toolTags.length; i++) {
+            const t = toolTags[i];
+            if (Math.abs(t.angle) > 0.02 || Math.abs(t.vel) > 0.02) {
+              t.vel += (-64 * t.angle - 5.4 * t.vel) * dt;
+              t.angle += t.vel * dt;
+              t.el.style.transform = `rotate(${t.angle.toFixed(2)}deg)`;
+            }
+          }
+        }
+
+        // Smooth damped 3D fountain pen tracking
+        if (renderer && scene && camera && penGroup) {
+          const mobileShiftX = IS_MOBILE() && activePenTarget.mode === 'scroll' ? 12 : 0;
+          penState.tx = activePenTarget.x + mobileShiftX;
+          penState.ty = activePenTarget.y;
+          const lerp = REDUCED_MOTION ? 1 : (isDrawing ? 0.45 : (introRunning ? 0.36 : 0.16));
+          penState.x += (penState.tx - penState.x) * lerp;
+          penState.y += (penState.ty - penState.y) * lerp;
+
+          const wp = screenToWorld(penState.x, penState.y);
+          penGroup.position.set(wp.x, wp.y, 0.08);
+          if (shadowMesh) {
+            const s = IS_MOBILE() ? 0.42 : 0.72;
+            shadowMesh.position.set(wp.x + 0.85 * s, wp.y + 0.62 * s, -0.05);
+          }
+
+          const vx = penState.tx - penState.x;
+          const targetRotZ = Math.max(-1.02, Math.min(-0.58, -0.78 + vx * 0.0022));
+          penState.rotZ += (targetRotZ - penState.rotZ) * 0.12;
+          penPivot.rotation.z = penState.rotZ;
+
+          renderer.render(scene, camera);
+        }
+
+        requestAnimationFrame(animate);
+      }
+
+      /* ----------------------------------------------------------
+         11. BOOTSTRAP
+      ---------------------------------------------------------- */
+      window.addEventListener('scroll', updateScrollInk, { passive: true });
+      window.addEventListener('resize', () => {
+        resizeHeroDrawCanvas();
+        if (renderer && camera) {
+          camera.aspect = window.innerWidth / window.innerHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(window.innerWidth, window.innerHeight);
+          updatePenScale();
+        }
+        buildContinuousInkPath();
+      });
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(() => buildContinuousInkPath()).observe(pageRoot);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => buildContinuousInkPath());
+      }
+
+      window.addEventListener('load', () => {
+        resizeHeroDrawCanvas();
+        init3DPen();
+        buildContinuousInkPath();
+        fetchGitHubRepos(false);
+        runHeroIntro();
+        requestAnimationFrame(animate);
+      });
+    })();
+  </script>
+</body>
 </html>
